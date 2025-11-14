@@ -1,0 +1,69 @@
+import type React from "react"
+import Link from "next/link"
+import { BarChart3, CreditCard } from "lucide-react"
+import AdminLogout from "@/components/admin-logout"
+import { createClient } from "@/lib/supabase-server"
+import { redirect } from "next/navigation"
+
+export default async function AdminLayout({ children }: { children: React.ReactNode }) {
+  const supabase = await createClient()
+  const {
+    data: { session },
+  } = await supabase.auth.getSession()
+
+  if (!session) {
+    redirect("/admin/login")
+  }
+
+  return (
+    <div className="min-h-screen bg-white flex flex-col">
+      {/* Admin Navbar */}
+      <nav className="bg-black text-white border-b border-gray-900 sticky top-0 z-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex justify-between items-center h-16">
+            <Link href="/admin/dashboard" className="font-bold text-xl">
+              SDMPL Admin
+            </Link>
+
+            <div className="hidden md:flex gap-6 items-center">
+              <Link href="/admin/dashboard" className="text-gray-300 hover:text-white transition-colors">
+                Dashboard
+              </Link>
+              <Link href="/admin/payments" className="text-gray-300 hover:text-white transition-colors">
+                Payments
+              </Link>
+            </div>
+
+            <AdminLogout />
+          </div>
+        </div>
+      </nav>
+
+      {/* Main Content */}
+      <div className="flex flex-1">
+        {/* Sidebar - hidden on mobile */}
+        <aside className="hidden md:block w-64 bg-gray-50 border-r border-gray-300 p-6">
+          <div className="space-y-4">
+            <Link
+              href="/admin/dashboard"
+              className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-200 transition-colors text-gray-900"
+            >
+              <BarChart3 size={20} />
+              Dashboard
+            </Link>
+            <Link
+              href="/admin/payments"
+              className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-200 transition-colors text-gray-900"
+            >
+              <CreditCard size={20} />
+              Payments
+            </Link>
+          </div>
+        </aside>
+
+        {/* Page Content */}
+        <main className="flex-1 overflow-auto">{children}</main>
+      </div>
+    </div>
+  )
+}
