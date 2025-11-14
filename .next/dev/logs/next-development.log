@@ -1,0 +1,1482 @@
+[00:00:01.927] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:02.178] Server  LOG      ✓ Ready in 1560ms
+[00:00:19.291] Server  ERROR   Error: fetch failed
+    at context.fetch (D:\husen\SDMPL\node_modules\next\dist\server\web\sandbox\context.js:322:60)
+    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:556:23
+    at _handleRequest (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:910:24)
+    at _request (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:897:24)
+    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4732:225
+    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:626:42
+    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:638:11
+    at new Promise (<anonymous>)
+    at retryable (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:620:21)
+    at SupabaseAuthClient._refreshAccessToken (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4727:224)
+    at SupabaseAuthClient._callRefreshToken (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4883:48)
+    at SupabaseAuthClient.__loadSession (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4036:57)
+    at async SupabaseAuthClient._useSession (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:3966:28)
+    at async SupabaseAuthClient._emitInitialSession (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4509:16) {
+  
+}
+[00:00:19.598] Server  ERROR   Error: fetch failed
+    at context.fetch (D:\husen\SDMPL\node_modules\next\dist\server\web\sandbox\context.js:322:60)
+    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:556:23
+    at _handleRequest (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:910:24)
+    at _request (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:897:24)
+    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4732:225
+    at async D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:626:36 {
+  
+}
+[00:00:20.046] Server  ERROR   Error: fetch failed
+    at context.fetch (D:\husen\SDMPL\node_modules\next\dist\server\web\sandbox\context.js:322:60)
+    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:556:23
+    at _handleRequest (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:910:24)
+    at _request (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:897:24)
+    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4732:225
+    at async D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:626:36 {
+  
+}
+[00:00:20.894] Server  ERROR   Error: fetch failed
+    at context.fetch (D:\husen\SDMPL\node_modules\next\dist\server\web\sandbox\context.js:322:60)
+    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:556:23
+    at _handleRequest (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:910:24)
+    at _request (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:897:24)
+    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4732:225
+    at async D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:626:36 {
+  
+}
+[00:00:27.990] Server  LOG      ○ Compiling /admin/dashboard ...
+[00:00:33.586] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:36.155] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:36.155] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:00:36.155] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138188130}
+[00:00:48.753] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138200726}
+[00:01:12.065] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138224029}
+[00:02:03.356] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138275336}
+[00:02:22.326] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138294303}
+[00:02:57.640] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:59.116] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:59.117] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:59.117] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138331093}
+[00:05:58.665] Server  LOG      ✓ Compiled in 535ms
+[00:06:11.391] Server  LOG      ✓ Compiled in 448ms
+[00:06:13.640] Server  LOG      ✓ Compiled in 159ms
+[00:06:15.839] Server  LOG      ✓ Compiled in 230ms
+[00:06:39.279] Server  LOG      ✓ Compiled in 392ms
+[00:06:52.104] Server  LOG      ✓ Compiled in 502ms
+[00:06:54.656] Server  LOG      ✓ Compiled in 203ms
+[00:09:57.323] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138749300}
+[00:10:03.101] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138754996}
+[00:10:05.577] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138757546}
+[00:10:15.540] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138767517}
+[00:10:17.801] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138769769}
+[00:10:20.882] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138772804}
+[00:10:53.118] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138805076}
+[00:11:08.098] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138819904}
+[00:13:21.800] Server  LOG      ✓ Compiled in 106ms
+[00:13:24.425] Server  LOG      ✓ Compiled in 103ms
+[00:13:27.198] Server  LOG      ✓ Compiled in 259ms
+[00:13:55.754] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138987717}
+[00:19:04.685] Server  LOG      ✓ Compiled in 183ms
+[00:19:06.140] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763139298022}
+[00:19:12.416] Server  LOG      ✓ Compiled in 305ms
+[00:19:15.098] Server  LOG      ✓ Compiled in 196ms
+[00:19:18.119] Server  LOG      ✓ Compiled in 205ms
+[00:19:21.201] Server  LOG      ✓ Compiled in 245ms
+[00:19:53.834] Server  LOG      ✓ Compiled in 623ms
+[00:20:06.866] Server  LOG      ✓ Compiled in 405ms
+[00:20:17.599] Server  LOG      ✓ Compiled in 211ms
+[00:20:34.500] Server  LOG      ✓ Compiled in 420ms
+[00:21:24.521] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:25.978] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:21:25.979] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[00:21:25.979] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763139437957}
+[00:23:08.605] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763139540566}
+[00:23:37.246] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763139569137}
+[00:24:01.494] Server  LOG     [API] Image uploaded successfully: {}
+[00:24:01.609] Browser LOG     [Payment] Creating Razorpay order...
+[00:24:03.340] Server  ERROR   Order creation error: {}
+[00:24:03.453] Browser ERROR   [Payment] Registration error: {}
+[00:25:00.824] Server  LOG      ✓ Compiled in 96ms
+[00:29:25.211] Server  LOG      ✓ Compiled in 91ms
+[00:29:27.262] Server  LOG      ✓ Compiled in 80ms
+[00:29:29.481] Server  LOG      ✓ Compiled in 83ms
+[00:29:31.670] Server  LOG      ✓ Compiled in 107ms
+[00:29:33.926] Server  LOG      ✓ Compiled in 98ms
+[00:29:36.211] Server  LOG      ✓ Compiled in 108ms
+[00:29:36.709] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:36.709] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:38.532] Server  LOG      ✓ Compiled in 107ms
+[00:29:38.708] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:38.708] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:42.832] Server  LOG      ✓ Compiled in 220ms
+[00:29:42.946] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:43.710] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:47.010] Server  LOG      ✓ Compiled in 183ms
+[00:29:47.119] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:47.712] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:51.266] Server  LOG      ✓ Compiled in 225ms
+[00:29:51.714] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:51.714] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:53.529] Server  LOG      ✓ Compiled in 128ms
+[00:29:53.714] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:53.714] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:55.929] Server  LOG      ✓ Compiled in 105ms
+[00:29:56.717] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:56.718] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:58.712] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:29:58.712] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:02.139] Server  LOG      ✓ Compiled in 88ms
+[00:30:02.712] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:02.712] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:05.472] Server  LOG      ✓ Compiled in 216ms
+[00:30:05.582] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:05.712] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:10.070] Server  LOG      ✓ Compiled in 277ms
+[00:30:10.180] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:10.698] Server  ERROR    ⨯ ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+
+
+[00:30:10.725] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:10.827] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:11.709] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:12.290] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:12.545] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:12.712] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:12.712] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:13.531] Browser ERROR   uncaughtError: Error: ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+
+
+[00:30:14.720] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:14.720] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:14.720] Browser ERROR   ./app/register/page.tsx:274:13
+Ecmascript file had an error
+  272 |
+  273 |       const razorpayConfig = await getRazorpayConfig()
+> 274 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  275 |       if (!razorpayConfig.key) {
+  276 |         throw new Error("Razorpay key not configured")
+  277 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:16.118] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:16.118] Browser ERROR   ./app/register/page.tsx:275:13
+Ecmascript file had an error
+  273 |
+  274 |       const razorpayConfig = await getRazorpayConfig()
+> 275 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  276 |       if (!razorpayConfig.key) {
+  277 |         throw new Error("Razorpay key not configured")
+  278 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:16.711] Browser ERROR   ./app/register/page.tsx:273:13
+Ecmascript file had an error
+  271 |
+  272 |       const razorpayConfig = await getRazorpayConfig()
+> 273 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  274 |       if (!razorpayConfig.key) {
+  275 |         throw new Error("Razorpay key not configured")
+  276 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:16.716] Browser ERROR   ./app/register/page.tsx:274:13
+Ecmascript file had an error
+  272 |
+  273 |       const razorpayConfig = await getRazorpayConfig()
+> 274 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  275 |       if (!razorpayConfig.key) {
+  276 |         throw new Error("Razorpay key not configured")
+  277 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:16.716] Browser ERROR   ./app/register/page.tsx:273:13
+Ecmascript file had an error
+  271 |
+  272 |       const razorpayConfig = await getRazorpayConfig()
+> 273 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  274 |       if (!razorpayConfig.key) {
+  275 |         throw new Error("Razorpay key not configured")
+  276 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:18.720] Browser ERROR   ./app/register/page.tsx:272:13
+Ecmascript file had an error
+  270 |
+  271 |       const razorpayConfig = await getRazorpayConfig()
+> 272 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  273 |       if (!razorpayConfig.key) {
+  274 |         throw new Error("Razorpay key not configured")
+  275 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:18.724] Browser ERROR   ./app/register/page.tsx:272:13
+Ecmascript file had an error
+  270 |
+  271 |       const razorpayConfig = await getRazorpayConfig()
+> 272 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  273 |       if (!razorpayConfig.key) {
+  274 |         throw new Error("Razorpay key not configured")
+  275 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:21.719] Browser ERROR   ./app/register/page.tsx:271:13
+Ecmascript file had an error
+  269 |
+  270 |       const razorpayConfig = await getRazorpayConfig()
+> 271 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  272 |       if (!razorpayConfig.key) {
+  273 |         throw new Error("Razorpay key not configured")
+  274 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:21.720] Browser ERROR   ./app/register/page.tsx:271:13
+Ecmascript file had an error
+  269 |
+  270 |       const razorpayConfig = await getRazorpayConfig()
+> 271 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  272 |       if (!razorpayConfig.key) {
+  273 |         throw new Error("Razorpay key not configured")
+  274 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:23.708] Browser ERROR   ./app/register/page.tsx:270:13
+Ecmascript file had an error
+  268 |
+  269 |       const razorpayConfig = await getRazorpayConfig()
+> 270 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  271 |       if (!razorpayConfig.key) {
+  272 |         throw new Error("Razorpay key not configured")
+  273 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:23.710] Browser ERROR   ./app/register/page.tsx:270:13
+Ecmascript file had an error
+  268 |
+  269 |       const razorpayConfig = await getRazorpayConfig()
+> 270 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  271 |       if (!razorpayConfig.key) {
+  272 |         throw new Error("Razorpay key not configured")
+  273 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:26.710] Browser ERROR   ./app/register/page.tsx:269:13
+Ecmascript file had an error
+  267 |
+  268 |       const razorpayConfig = await getRazorpayConfig()
+> 269 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  270 |       if (!razorpayConfig.key) {
+  271 |         throw new Error("Razorpay key not configured")
+  272 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:26.710] Browser ERROR   ./app/register/page.tsx:269:13
+Ecmascript file had an error
+  267 |
+  268 |       const razorpayConfig = await getRazorpayConfig()
+> 269 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  270 |       if (!razorpayConfig.key) {
+  271 |         throw new Error("Razorpay key not configured")
+  272 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:28.708] Browser ERROR   ./app/register/page.tsx:268:13
+Ecmascript file had an error
+  266 |
+  267 |       const razorpayConfig = await getRazorpayConfig()
+> 268 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  269 |       if (!razorpayConfig.key) {
+  270 |         throw new Error("Razorpay key not configured")
+  271 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:28.709] Browser ERROR   ./app/register/page.tsx:268:13
+Ecmascript file had an error
+  266 |
+  267 |       const razorpayConfig = await getRazorpayConfig()
+> 268 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  269 |       if (!razorpayConfig.key) {
+  270 |         throw new Error("Razorpay key not configured")
+  271 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:30.715] Browser ERROR   ./app/register/page.tsx:267:13
+Ecmascript file had an error
+  265 |
+  266 |       const razorpayConfig = await getRazorpayConfig()
+> 267 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  268 |       if (!razorpayConfig.key) {
+  269 |         throw new Error("Razorpay key not configured")
+  270 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:30.717] Browser ERROR   ./app/register/page.tsx:267:13
+Ecmascript file had an error
+  265 |
+  266 |       const razorpayConfig = await getRazorpayConfig()
+> 267 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  268 |       if (!razorpayConfig.key) {
+  269 |         throw new Error("Razorpay key not configured")
+  270 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:33.712] Browser ERROR   ./app/register/page.tsx:266:13
+Ecmascript file had an error
+  264 |
+  265 |       const razorpayConfig = await getRazorpayConfig()
+> 266 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  267 |       if (!razorpayConfig.key) {
+  268 |         throw new Error("Razorpay key not configured")
+  269 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:33.715] Browser ERROR   ./app/register/page.tsx:266:13
+Ecmascript file had an error
+  264 |
+  265 |       const razorpayConfig = await getRazorpayConfig()
+> 266 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  267 |       if (!razorpayConfig.key) {
+  268 |         throw new Error("Razorpay key not configured")
+  269 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:35.714] Browser ERROR   ./app/register/page.tsx:265:13
+Ecmascript file had an error
+  263 |
+  264 |       const razorpayConfig = await getRazorpayConfig()
+> 265 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  266 |       if (!razorpayConfig.key) {
+  267 |         throw new Error("Razorpay key not configured")
+  268 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:35.716] Browser ERROR   ./app/register/page.tsx:265:13
+Ecmascript file had an error
+  263 |
+  264 |       const razorpayConfig = await getRazorpayConfig()
+> 265 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  266 |       if (!razorpayConfig.key) {
+  267 |         throw new Error("Razorpay key not configured")
+  268 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:38.712] Browser ERROR   ./app/register/page.tsx:264:13
+Ecmascript file had an error
+  262 |
+  263 |       const razorpayConfig = await getRazorpayConfig()
+> 264 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  265 |       if (!razorpayConfig.key) {
+  266 |         throw new Error("Razorpay key not configured")
+  267 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:38.713] Browser ERROR   ./app/register/page.tsx:264:13
+Ecmascript file had an error
+  262 |
+  263 |       const razorpayConfig = await getRazorpayConfig()
+> 264 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  265 |       if (!razorpayConfig.key) {
+  266 |         throw new Error("Razorpay key not configured")
+  267 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:40.707] Browser ERROR   ./app/register/page.tsx:263:13
+Ecmascript file had an error
+  261 |
+  262 |       const razorpayConfig = await getRazorpayConfig()
+> 263 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  264 |       if (!razorpayConfig.key) {
+  265 |         throw new Error("Razorpay key not configured")
+  266 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:40.709] Browser ERROR   ./app/register/page.tsx:263:13
+Ecmascript file had an error
+  261 |
+  262 |       const razorpayConfig = await getRazorpayConfig()
+> 263 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  264 |       if (!razorpayConfig.key) {
+  265 |         throw new Error("Razorpay key not configured")
+  266 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:43.706] Browser ERROR   ./app/register/page.tsx:262:13
+Ecmascript file had an error
+  260 |
+  261 |       const razorpayConfig = await getRazorpayConfig()
+> 262 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  263 |       if (!razorpayConfig.key) {
+  264 |         throw new Error("Razorpay key not configured")
+  265 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:43.706] Browser ERROR   ./app/register/page.tsx:262:13
+Ecmascript file had an error
+  260 |
+  261 |       const razorpayConfig = await getRazorpayConfig()
+> 262 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  263 |       if (!razorpayConfig.key) {
+  264 |         throw new Error("Razorpay key not configured")
+  265 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:45.715] Browser ERROR   ./app/register/page.tsx:260:13
+Ecmascript file had an error
+  258 |
+  259 |       const razorpayConfig = await getRazorpayConfig()
+> 260 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  261 |       if (!razorpayConfig.key) {
+  262 |         throw new Error("Razorpay key not configured")
+  263 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:45.717] Browser ERROR   ./app/register/page.tsx:260:13
+Ecmascript file had an error
+  258 |
+  259 |       const razorpayConfig = await getRazorpayConfig()
+> 260 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  261 |       if (!razorpayConfig.key) {
+  262 |         throw new Error("Razorpay key not configured")
+  263 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:48.712] Browser ERROR   ./app/register/page.tsx:259:13
+Ecmascript file had an error
+  257 |
+  258 |       const razorpayConfig = await getRazorpayConfig()
+> 259 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  260 |       if (!razorpayConfig.key) {
+  261 |         throw new Error("Razorpay key not configured")
+  262 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:48.713] Browser ERROR   ./app/register/page.tsx:259:13
+Ecmascript file had an error
+  257 |
+  258 |       const razorpayConfig = await getRazorpayConfig()
+> 259 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  260 |       if (!razorpayConfig.key) {
+  261 |         throw new Error("Razorpay key not configured")
+  262 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:51.706] Browser ERROR   ./app/register/page.tsx:259:13
+Ecmascript file had an error
+  257 |
+  258 |       const razorpayConfig = await getRazorpayConfig()
+> 259 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  260 |       if (!razorpayConfig.key) {
+  261 |         throw new Error("Razorpay key not configured")
+  262 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:30:51.713] Browser ERROR   ./app/register/page.tsx:259:13
+Ecmascript file had an error
+  257 |
+  258 |       const razorpayConfig = await getRazorpayConfig()
+> 259 |       const razorpayConfig = await getRazorpayConfig()
+      |             ^^^^^^^^^^^^^^
+  260 |       if (!razorpayConfig.key) {
+  261 |         throw new Error("Razorpay key not configured")
+  262 |       }
+
+the name `razorpayConfig` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/register/page.tsx [Client Component Browser]
+    ./app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/register/page.tsx [Client Component SSR]
+    ./app/register/page.tsx [Server Component]
+[00:31:03.092] Server  LOG      ✓ Compiled in 62ms
+[00:31:06.216] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:08.711] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:31:08.711] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[00:31:08.711] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140019697}
+[00:31:28.118] Server  LOG      ✓ Compiled in 83ms
+[00:31:30.809] Server  LOG      ✓ Compiled in 172ms
+[00:31:35.408] Server  LOG      ✓ Compiled in 151ms
+[00:31:40.408] Server  LOG      ✓ Compiled in 66ms
+[00:31:42.838] Server  LOG      ✓ Compiled in 117ms
+[00:31:45.302] Server  LOG      ✓ Compiled in 84ms
+[00:31:51.205] Server  LOG      ✓ Compiled in 260ms
+[00:31:54.267] Server  LOG      ✓ Compiled in 86ms
+[00:31:55.303] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:56.101] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:56.718] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:31:56.718] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[00:31:56.718] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140068614}
+[00:31:57.636] Server  LOG      ✓ Compiled in 82ms
+[00:31:57.715] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:31:57.715] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:31:57.715] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140069061}
+[00:32:00.262] Server  LOG      ✓ Compiled in 80ms
+[00:32:02.974] Server  LOG      ✓ Compiled in 79ms
+[00:32:05.601] Server  LOG      ✓ Compiled in 50ms
+[00:34:08.307] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:09.562] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:34:09.562] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:34:09.562] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140201537}
+[00:34:18.165] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140210147}
+[00:34:25.923] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140217903}
+[00:35:08.233] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140260211}
+[00:35:25.303] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140277281}
+[00:38:30.187] Server  LOG      ✓ Compiled in 158ms
+[00:39:02.421] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140494405}
+[00:39:16.644] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:39:16.898] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:39:16.898] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/login","route":"/admin/login"}
+[00:39:16.898] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140508874}
+[00:39:39.247] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:39:39.833] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:39:39.833] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:39:39.833] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140531817}
+[00:39:49.400] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140541318}

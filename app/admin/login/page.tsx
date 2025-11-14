@@ -2,7 +2,7 @@
 
 import type React from "react"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
@@ -16,11 +16,35 @@ export default function AdminLoginPage() {
   const [loading, setLoading] = useState(false)
   const [email, setEmail] = useState("")
   const [password, setPassword] = useState("")
+  const [supabase, setSupabase] = useState<any>(null)
 
-  const supabase = createBrowserClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-  )
+  useEffect(() => {
+    const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL
+    const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+
+    if (!supabaseUrl || !supabaseAnonKey) {
+      toast.error("Configuration error: Supabase credentials are missing")
+      return
+    }
+
+    const client = createBrowserClient(supabaseUrl, supabaseAnonKey, {
+      cookies: {
+        getAll() {
+          return document.cookie.split("; ").map((cookie) => {
+            const [name, ...rest] = cookie.split("=")
+            return { name, value: rest.join("=") }
+          })
+        },
+        setAll(cookiesToSet) {
+          cookiesToSet.forEach(({ name, value, options }) => {
+            document.cookie = `${name}=${value}; path=/; ${options?.maxAge ? `max-age=${options.maxAge};` : ""} ${options?.secure ? "secure;" : ""} ${options?.sameSite ? `samesite=${options.sameSite};` : ""}`
+          })
+        },
+      },
+    })
+
+    setSupabase(client)
+  }, [])
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -30,24 +54,38 @@ export default function AdminLoginPage() {
       return
     }
 
+    if (!supabase) {
+      toast.error("Supabase client not initialized. Please refresh the page.")
+      return
+    }
+
     setLoading(true)
 
     try {
-      const { error } = await supabase.auth.signInWithPassword({
-        email,
-        password,
+      const { data, error } = await supabase.auth.signInWithPassword({
+        email: email.trim(),
+        password: password.trim(),
       })
 
       if (error) {
-        toast.error(error.message || "Login failed")
+        toast.error(error.message || "Login failed. Please check your credentials.")
+        setLoading(false)
         return
       }
 
-      toast.success("Login successful!")
-      router.push("/admin/dashboard")
-    } catch (err) {
-      toast.error("An error occurred during login")
-    } finally {
+      if (data?.session) {
+        toast.success("Login successful!")
+        
+        setTimeout(() => {
+          router.push("/admin/dashboard")
+          router.refresh()
+        }, 100)
+      } else {
+        toast.error("Login failed: No session created")
+        setLoading(false)
+      }
+    } catch (err: any) {
+      toast.error(err.message || "An error occurred during login")
       setLoading(false)
     }
   }

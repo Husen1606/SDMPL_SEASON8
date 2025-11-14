@@ -1,0 +1,21 @@
+{
+  "node": {
+    "0012337099e0ae54a9989b3bd419cd72ca9477b2fd": {
+      "workers": {
+        "app/register/page": {
+          "moduleId": "[project]/.next-internal/server/app/register/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions/razorpay.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getRazorpayConfig",
+          "filename": "app/actions/razorpay.ts"
+        }
+      },
+      "layer": {
+        "app/register/page": "action-browser"
+      },
+      "filename": "app/actions/razorpay.ts",
+      "exportedName": "getRazorpayConfig"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "lw0oZtOkw4nmVkOyViEaK9ompiKcXEovdlObJFYxruk="
+}

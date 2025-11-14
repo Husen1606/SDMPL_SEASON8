@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import Navbar from "@/components/navbar"
+import Footer from "@/components/footer"
 import Link from "next/link"
 import { CheckCircle } from "lucide-react"
 
@@ -100,11 +101,7 @@ export default function SuccessPage() {
         </Card>
       </section>
 
-      <footer className="bg-black text-white py-8 mt-12 border-t border-gray-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-gray-400">© 2025 SDMPL Cricket Tournament. All rights reserved.</p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   )
 }

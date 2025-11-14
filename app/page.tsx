@@ -3,6 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import Navbar from "@/components/navbar"
+import Footer from "@/components/footer"
 import Link from "next/link"
 import { Zap, Trophy, Users, Calendar } from "lucide-react"
 
@@ -47,8 +48,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-gray-200">
-        <div className="grid md:grid-cols-3 gap-8">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 border-t border-gray-200">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           <Card className="border border-gray-300 shadow-none hover:shadow-md transition-shadow">
             <CardHeader>
               <Zap className="w-8 h-8 text-black mb-2" />
@@ -84,7 +85,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-gray-200">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 border-t border-gray-200">
         <Card className="border border-gray-300 shadow-none">
           <CardHeader>
             <CardTitle className="text-3xl font-bold">Tournament Rules</CardTitle>
@@ -117,11 +118,7 @@ export default function HomePage() {
         </Card>
       </section>
 
-      <footer className="bg-black text-white py-12 mt-20 border-t border-gray-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-gray-400">© 2025 SDMPL Cricket Tournament. All rights reserved.</p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   )
 }

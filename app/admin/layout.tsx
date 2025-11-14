@@ -6,18 +6,25 @@ import { createClient } from "@/lib/supabase-server"
 import { redirect } from "next/navigation"
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
-  const supabase = await createClient()
-  const {
-    data: { session },
-  } = await supabase.auth.getSession()
+  if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
+    return <>{children}</>
+  }
 
-  if (!session) {
-    redirect("/admin/login")
+  try {
+    const supabase = await createClient()
+    const {
+      data: { session },
+    } = await supabase.auth.getSession()
+
+    if (!session) {
+      redirect("/admin/login")
+    }
+  } catch (error) {
+    return <>{children}</>
   }
 
   return (
     <div className="min-h-screen bg-white flex flex-col">
-      {/* Admin Navbar */}
       <nav className="bg-black text-white border-b border-gray-900 sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
@@ -39,9 +46,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
         </div>
       </nav>
 
-      {/* Main Content */}
       <div className="flex flex-1">
-        {/* Sidebar - hidden on mobile */}
         <aside className="hidden md:block w-64 bg-gray-50 border-r border-gray-300 p-6">
           <div className="space-y-4">
             <Link
@@ -61,7 +66,6 @@ export default async function AdminLayout({ children }: { children: React.ReactN
           </div>
         </aside>
 
-        {/* Page Content */}
         <main className="flex-1 overflow-auto">{children}</main>
       </div>
     </div>

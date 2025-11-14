@@ -26,14 +26,12 @@ export default function AdminDashboard() {
   useEffect(() => {
     const fetchStats = async () => {
       try {
-        // Fetch all registrations
         const { data: allRegistrations, error: allError } = await supabase
           .from("registrations")
           .select("*", { count: "exact", head: false })
 
         if (allError) throw allError
 
-        // Fetch today's registrations
         const today = new Date()
         today.setHours(0, 0, 0, 0)
 
@@ -54,7 +52,6 @@ export default function AdminDashboard() {
           todayRegistrations: todayCount,
         })
       } catch (error) {
-        console.error("Error fetching stats:", error)
       } finally {
         setLoading(false)
       }

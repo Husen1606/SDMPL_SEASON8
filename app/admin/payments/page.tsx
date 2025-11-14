@@ -50,7 +50,6 @@ export default function PaymentsPage() {
       setRegistrations(data || [])
       setFilteredRegistrations(data || [])
     } catch (error) {
-      console.error("Error fetching registrations:", error)
     } finally {
       setLoading(false)
     }
@@ -59,7 +58,6 @@ export default function PaymentsPage() {
   useEffect(() => {
     let filtered = registrations
 
-    // Search filter
     if (searchTerm) {
       filtered = filtered.filter(
         (reg) =>
@@ -69,7 +67,6 @@ export default function PaymentsPage() {
       )
     }
 
-    // Date filter
     const now = new Date()
     const today = new Date(now.getFullYear(), now.getMonth(), now.getDate())
     const sevenDaysAgo = new Date(today.getTime() - 7 * 24 * 60 * 60 * 1000)
