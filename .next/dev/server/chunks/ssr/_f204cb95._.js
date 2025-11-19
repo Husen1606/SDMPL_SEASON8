@@ -11,7 +11,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 async function getRazorpayConfig() {
     return {
-        key: ("TURBOPACK compile-time value", "your_razorpay_key_id")
+        key: ("TURBOPACK compile-time value", "rzp_test_RfiyQn31JTKpob")
     };
 }
 ;

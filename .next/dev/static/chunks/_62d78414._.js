@@ -200,16 +200,19 @@ function PaymentsPage() {
             if (error) throw error;
             setRegistrations(data || []);
             setFilteredRegistrations(data || []);
-        } catch (error) {} finally{
+        } catch (error) {
+            console.error(error);
+        } finally{
             setLoading(false);
         }
     };
+    // SEARCH + FILTER
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "PaymentsPage.useEffect": ()=>{
             let filtered = registrations;
             if (searchTerm) {
                 filtered = filtered.filter({
-                    "PaymentsPage.useEffect": (reg)=>reg.name.toLowerCase().includes(searchTerm.toLowerCase()) || reg.usn.toLowerCase().includes(searchTerm.toLowerCase()) || reg.team_name.toLowerCase().includes(searchTerm.toLowerCase())
+                    "PaymentsPage.useEffect": (reg)=>reg.name.toLowerCase().includes(searchTerm.toLowerCase()) || reg.usn.toLowerCase().includes(searchTerm.toLowerCase()) || reg.phone.includes(searchTerm) || reg.utr.includes(searchTerm)
                 }["PaymentsPage.useEffect"]);
             }
             const now = new Date();
@@ -218,24 +221,15 @@ function PaymentsPage() {
             const monthStart = new Date(now.getFullYear(), now.getMonth(), 1);
             if (filterType === "today") {
                 filtered = filtered.filter({
-                    "PaymentsPage.useEffect": (reg)=>{
-                        const regDate = new Date(reg.created_at);
-                        return regDate >= today;
-                    }
+                    "PaymentsPage.useEffect": (reg)=>new Date(reg.created_at) >= today
                 }["PaymentsPage.useEffect"]);
             } else if (filterType === "week") {
                 filtered = filtered.filter({
-                    "PaymentsPage.useEffect": (reg)=>{
-                        const regDate = new Date(reg.created_at);
-                        return regDate >= sevenDaysAgo;
-                    }
+                    "PaymentsPage.useEffect": (reg)=>new Date(reg.created_at) >= sevenDaysAgo
                 }["PaymentsPage.useEffect"]);
             } else if (filterType === "month") {
                 filtered = filtered.filter({
-                    "PaymentsPage.useEffect": (reg)=>{
-                        const regDate = new Date(reg.created_at);
-                        return regDate >= monthStart;
-                    }
+                    "PaymentsPage.useEffect": (reg)=>new Date(reg.created_at) >= monthStart
                 }["PaymentsPage.useEffect"]);
             }
             setFilteredRegistrations(filtered);
@@ -257,24 +251,24 @@ function PaymentsPage() {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                         className: "text-3xl font-bold text-black",
-                        children: "Payments & Registrations"
+                        children: "Registrations (Admin Panel)"
                     }, void 0, false, {
                         fileName: "[project]/app/admin/payments/page.tsx",
-                        lineNumber: 103,
+                        lineNumber: 98,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         className: "text-gray-600 mt-2",
-                        children: "View all tournament registrations and payment details"
+                        children: "All manually paid registrations with UTR verification"
                     }, void 0, false, {
                         fileName: "[project]/app/admin/payments/page.tsx",
-                        lineNumber: 104,
+                        lineNumber: 99,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/admin/payments/page.tsx",
-                lineNumber: 102,
+                lineNumber: 97,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -288,24 +282,24 @@ function PaymentsPage() {
                                 size: 20
                             }, void 0, false, {
                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                lineNumber: 110,
+                                lineNumber: 105,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$input$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Input"], {
                                 type: "text",
-                                placeholder: "Search by name, USN, or team...",
+                                placeholder: "Search by name, USN, phone, or UTR...",
                                 value: searchTerm,
                                 onChange: (e)=>setSearchTerm(e.target.value),
                                 className: "pl-10 h-10 border-gray-300"
                             }, void 0, false, {
                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                lineNumber: 111,
+                                lineNumber: 106,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/admin/payments/page.tsx",
-                        lineNumber: 109,
+                        lineNumber: 104,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -318,7 +312,7 @@ function PaymentsPage() {
                                 children: "All Time"
                             }, void 0, false, {
                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                lineNumber: 125,
+                                lineNumber: 120,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -326,7 +320,7 @@ function PaymentsPage() {
                                 children: "Today"
                             }, void 0, false, {
                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                lineNumber: 126,
+                                lineNumber: 121,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -334,7 +328,7 @@ function PaymentsPage() {
                                 children: "Last 7 Days"
                             }, void 0, false, {
                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                lineNumber: 127,
+                                lineNumber: 122,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -342,48 +336,34 @@ function PaymentsPage() {
                                 children: "This Month"
                             }, void 0, false, {
                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                lineNumber: 128,
+                                lineNumber: 123,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/admin/payments/page.tsx",
-                        lineNumber: 120,
+                        lineNumber: 115,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/admin/payments/page.tsx",
-                lineNumber: 108,
+                lineNumber: 103,
                 columnNumber: 7
             }, this),
             loading ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "text-center py-12",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    className: "text-gray-600",
-                    children: "Loading registrations..."
-                }, void 0, false, {
-                    fileName: "[project]/app/admin/payments/page.tsx",
-                    lineNumber: 134,
-                    columnNumber: 11
-                }, this)
+                className: "text-center py-12 text-gray-600",
+                children: "Loading registrations..."
             }, void 0, false, {
                 fileName: "[project]/app/admin/payments/page.tsx",
-                lineNumber: 133,
+                lineNumber: 128,
                 columnNumber: 9
             }, this) : filteredRegistrations.length === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "text-center py-12",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    className: "text-gray-600",
-                    children: "No registrations found"
-                }, void 0, false, {
-                    fileName: "[project]/app/admin/payments/page.tsx",
-                    lineNumber: 138,
-                    columnNumber: 11
-                }, this)
+                className: "text-center py-12 text-gray-600",
+                children: "No registrations found"
             }, void 0, false, {
                 fileName: "[project]/app/admin/payments/page.tsx",
-                lineNumber: 137,
+                lineNumber: 130,
                 columnNumber: 9
             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                 children: [
@@ -397,136 +377,191 @@ function PaymentsPage() {
                                         className: "bg-black text-white",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "border border-gray-300 px-4 py-3 text-left text-sm font-semibold",
+                                                className: "border px-4 py-3",
+                                                children: "Image"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/admin/payments/page.tsx",
+                                                lineNumber: 138,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                                className: "border px-4 py-3",
                                                 children: "Name"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                                lineNumber: 147,
+                                                lineNumber: 139,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "border border-gray-300 px-4 py-3 text-left text-sm font-semibold",
+                                                className: "border px-4 py-3",
                                                 children: "USN"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                                lineNumber: 148,
+                                                lineNumber: 140,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "border border-gray-300 px-4 py-3 text-left text-sm font-semibold",
+                                                className: "border px-4 py-3",
                                                 children: "Phone"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                                lineNumber: 149,
+                                                lineNumber: 141,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "border border-gray-300 px-4 py-3 text-left text-sm font-semibold",
-                                                children: "Team"
+                                                className: "border px-4 py-3",
+                                                children: "Dept"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                                lineNumber: 150,
+                                                lineNumber: 142,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "border border-gray-300 px-4 py-3 text-left text-sm font-semibold",
-                                                children: "Payment ID"
+                                                className: "border px-4 py-3",
+                                                children: "Year"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                                lineNumber: 151,
+                                                lineNumber: 143,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "border border-gray-300 px-4 py-3 text-left text-sm font-semibold",
-                                                children: "Date"
+                                                className: "border px-4 py-3",
+                                                children: "Previously Played"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                                lineNumber: 152,
+                                                lineNumber: 144,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                                className: "border px-4 py-3",
+                                                children: "UTR"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/admin/payments/page.tsx",
+                                                lineNumber: 145,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                                className: "border px-4 py-3",
+                                                children: "Registered On"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/admin/payments/page.tsx",
+                                                lineNumber: 146,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/admin/payments/page.tsx",
-                                        lineNumber: 146,
+                                        lineNumber: 137,
                                         columnNumber: 17
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/app/admin/payments/page.tsx",
-                                    lineNumber: 145,
+                                    lineNumber: 136,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
                                     children: paginatedRegistrations.map((reg)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
-                                            className: "hover:bg-gray-50 border-b border-gray-300",
+                                            className: "border-b hover:bg-gray-50",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    className: "border border-gray-300 px-4 py-3 text-sm",
-                                                    children: reg.name
+                                                    className: "border px-4 py-2",
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                        src: reg.player_image || "/placeholder.svg",
+                                                        className: "w-16 h-16 rounded object-cover"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/app/admin/payments/page.tsx",
+                                                        lineNumber: 154,
+                                                        columnNumber: 23
+                                                    }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 158,
+                                                    lineNumber: 153,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    className: "border border-gray-300 px-4 py-3 text-sm",
-                                                    children: reg.usn
+                                                    className: "border px-4 py-2",
+                                                    children: reg.name
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/admin/payments/page.tsx",
                                                     lineNumber: 159,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    className: "border border-gray-300 px-4 py-3 text-sm",
-                                                    children: reg.phone
+                                                    className: "border px-4 py-2",
+                                                    children: reg.usn
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/admin/payments/page.tsx",
                                                     lineNumber: 160,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    className: "border border-gray-300 px-4 py-3 text-sm",
-                                                    children: reg.team_name
+                                                    className: "border px-4 py-2",
+                                                    children: reg.phone
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/admin/payments/page.tsx",
                                                     lineNumber: 161,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    className: "border border-gray-300 px-4 py-3 text-sm font-mono text-xs",
-                                                    children: reg.payment_id
+                                                    className: "border px-4 py-2",
+                                                    children: reg.department
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/admin/payments/page.tsx",
                                                     lineNumber: 162,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    className: "border border-gray-300 px-4 py-3 text-sm",
-                                                    children: new Date(reg.created_at).toLocaleDateString()
+                                                    className: "border px-4 py-2",
+                                                    children: reg.year
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/admin/payments/page.tsx",
                                                     lineNumber: 163,
+                                                    columnNumber: 21
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                                    className: "border px-4 py-2",
+                                                    children: reg.previously_played === "Yes" ? `Yes (${reg.played_for_team})` : "No"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/admin/payments/page.tsx",
+                                                    lineNumber: 164,
+                                                    columnNumber: 21
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                                    className: "border px-4 py-2 font-mono",
+                                                    children: reg.utr
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/admin/payments/page.tsx",
+                                                    lineNumber: 169,
+                                                    columnNumber: 21
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                                    className: "border px-4 py-2",
+                                                    children: new Date(reg.created_at).toLocaleString()
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/admin/payments/page.tsx",
+                                                    lineNumber: 170,
                                                     columnNumber: 21
                                                 }, this)
                                             ]
                                         }, reg.id, true, {
                                             fileName: "[project]/app/admin/payments/page.tsx",
-                                            lineNumber: 157,
+                                            lineNumber: 152,
                                             columnNumber: 19
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/app/admin/payments/page.tsx",
-                                    lineNumber: 155,
+                                    lineNumber: 150,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/admin/payments/page.tsx",
-                            lineNumber: 144,
+                            lineNumber: 135,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/app/admin/payments/page.tsx",
-                        lineNumber: 143,
+                        lineNumber: 134,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -536,164 +571,163 @@ function PaymentsPage() {
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
                                     className: "pt-6 space-y-3",
                                     children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-sm text-gray-600",
-                                                    children: "Name"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 178,
-                                                    columnNumber: 21
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "font-semibold text-gray-900",
-                                                    children: reg.name
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 179,
-                                                    columnNumber: 21
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/app/admin/payments/page.tsx",
-                                            lineNumber: 177,
-                                            columnNumber: 19
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-sm text-gray-600",
-                                                    children: "USN"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 182,
-                                                    columnNumber: 21
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "font-semibold text-gray-900",
-                                                    children: reg.usn
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 183,
-                                                    columnNumber: 21
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/app/admin/payments/page.tsx",
-                                            lineNumber: 181,
-                                            columnNumber: 19
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-sm text-gray-600",
-                                                    children: "Phone"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 186,
-                                                    columnNumber: 21
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "font-semibold text-gray-900",
-                                                    children: reg.phone
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 187,
-                                                    columnNumber: 21
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                            src: reg.player_image || "/placeholder.svg",
+                                            className: "w-32 h-32 rounded-lg object-cover mx-auto border"
+                                        }, void 0, false, {
                                             fileName: "[project]/app/admin/payments/page.tsx",
                                             lineNumber: 185,
                                             columnNumber: 19
                                         }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-sm text-gray-600",
-                                                    children: "Team"
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("b", {
+                                                    children: "Name:"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/admin/payments/page.tsx",
                                                     lineNumber: 190,
-                                                    columnNumber: 21
+                                                    columnNumber: 22
                                                 }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "font-semibold text-gray-900",
-                                                    children: reg.team_name
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 191,
-                                                    columnNumber: 21
-                                                }, this)
+                                                " ",
+                                                reg.name
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/app/admin/payments/page.tsx",
-                                            lineNumber: 189,
+                                            lineNumber: 190,
                                             columnNumber: 19
                                         }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-sm text-gray-600",
-                                                    children: "Payment ID"
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("b", {
+                                                    children: "USN:"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 194,
-                                                    columnNumber: 21
+                                                    lineNumber: 191,
+                                                    columnNumber: 22
                                                 }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "font-mono text-xs text-gray-900 break-all",
-                                                    children: reg.payment_id
+                                                " ",
+                                                reg.usn
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/admin/payments/page.tsx",
+                                            lineNumber: 191,
+                                            columnNumber: 19
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("b", {
+                                                    children: "Phone:"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 195,
-                                                    columnNumber: 21
-                                                }, this)
+                                                    lineNumber: 192,
+                                                    columnNumber: 22
+                                                }, this),
+                                                " ",
+                                                reg.phone
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/admin/payments/page.tsx",
+                                            lineNumber: 192,
+                                            columnNumber: 19
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("b", {
+                                                    children: "Department:"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/admin/payments/page.tsx",
+                                                    lineNumber: 193,
+                                                    columnNumber: 22
+                                                }, this),
+                                                " ",
+                                                reg.department
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/app/admin/payments/page.tsx",
                                             lineNumber: 193,
                                             columnNumber: 19
                                         }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-sm text-gray-600",
-                                                    children: "Date"
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("b", {
+                                                    children: "Year:"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 198,
-                                                    columnNumber: 21
+                                                    lineNumber: 194,
+                                                    columnNumber: 22
                                                 }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "font-semibold text-gray-900",
-                                                    children: new Date(reg.created_at).toLocaleDateString()
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/admin/payments/page.tsx",
-                                                    lineNumber: 199,
-                                                    columnNumber: 21
-                                                }, this)
+                                                " ",
+                                                reg.year
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/app/admin/payments/page.tsx",
-                                            lineNumber: 197,
+                                            lineNumber: 194,
+                                            columnNumber: 19
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("b", {
+                                                    children: "Previously Played:"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/admin/payments/page.tsx",
+                                                    lineNumber: 195,
+                                                    columnNumber: 22
+                                                }, this),
+                                                reg.previously_played === "Yes" ? `Yes (${reg.played_for_team})` : "No"
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/admin/payments/page.tsx",
+                                            lineNumber: 195,
+                                            columnNumber: 19
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("b", {
+                                                    children: "UTR:"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/admin/payments/page.tsx",
+                                                    lineNumber: 200,
+                                                    columnNumber: 22
+                                                }, this),
+                                                " ",
+                                                reg.utr
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/admin/payments/page.tsx",
+                                            lineNumber: 200,
+                                            columnNumber: 19
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("b", {
+                                                    children: "Registered:"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/admin/payments/page.tsx",
+                                                    lineNumber: 201,
+                                                    columnNumber: 22
+                                                }, this),
+                                                " ",
+                                                new Date(reg.created_at).toLocaleString()
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/admin/payments/page.tsx",
+                                            lineNumber: 201,
                                             columnNumber: 19
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/app/admin/payments/page.tsx",
-                                    lineNumber: 176,
+                                    lineNumber: 183,
                                     columnNumber: 17
                                 }, this)
                             }, reg.id, false, {
                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                lineNumber: 175,
+                                lineNumber: 182,
                                 columnNumber: 15
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/app/admin/payments/page.tsx",
-                        lineNumber: 173,
+                        lineNumber: 180,
                         columnNumber: 11
                     }, this),
                     totalPages > 1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -704,21 +738,19 @@ function PaymentsPage() {
                                 size: "icon",
                                 disabled: currentPage === 1,
                                 onClick: ()=>setCurrentPage(currentPage - 1),
-                                className: "border-gray-300",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$left$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronLeft$3e$__["ChevronLeft"], {
                                     size: 20
                                 }, void 0, false, {
                                     fileName: "[project]/app/admin/payments/page.tsx",
-                                    lineNumber: 216,
+                                    lineNumber: 217,
                                     columnNumber: 17
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                lineNumber: 209,
+                                lineNumber: 211,
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: "text-gray-700",
                                 children: [
                                     "Page ",
                                     currentPage,
@@ -727,7 +759,7 @@ function PaymentsPage() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                lineNumber: 219,
+                                lineNumber: 220,
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
@@ -735,7 +767,6 @@ function PaymentsPage() {
                                 size: "icon",
                                 disabled: currentPage === totalPages,
                                 onClick: ()=>setCurrentPage(currentPage + 1),
-                                className: "border-gray-300",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$right$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronRight$3e$__["ChevronRight"], {
                                     size: 20
                                 }, void 0, false, {
@@ -745,13 +776,13 @@ function PaymentsPage() {
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/app/admin/payments/page.tsx",
-                                lineNumber: 223,
+                                lineNumber: 224,
                                 columnNumber: 15
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/admin/payments/page.tsx",
-                        lineNumber: 208,
+                        lineNumber: 210,
                         columnNumber: 13
                     }, this)
                 ]
@@ -759,7 +790,7 @@ function PaymentsPage() {
         ]
     }, void 0, true, {
         fileName: "[project]/app/admin/payments/page.tsx",
-        lineNumber: 101,
+        lineNumber: 96,
         columnNumber: 5
     }, this);
 }

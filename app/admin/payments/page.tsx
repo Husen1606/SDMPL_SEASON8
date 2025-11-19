@@ -12,15 +12,13 @@ interface Registration {
   name: string
   usn: string
   phone: string
-  team_name: string
-  role: string
-  payment_id: string
-  order_id: string
-  created_at: string
   year: string
   department: string
   previously_played: string
-  played_for_team: string
+  played_for_team: string | null
+  player_image: string | null
+  utr: string
+  created_at: string
 }
 
 export default function PaymentsPage() {
@@ -43,18 +41,23 @@ export default function PaymentsPage() {
 
   const fetchRegistrations = async () => {
     try {
-      const { data, error } = await supabase.from("registrations").select("*").order("created_at", { ascending: false })
+      const { data, error } = await supabase
+        .from("registrations")
+        .select("*")
+        .order("created_at", { ascending: false })
 
       if (error) throw error
 
       setRegistrations(data || [])
       setFilteredRegistrations(data || [])
     } catch (error) {
+      console.error(error)
     } finally {
       setLoading(false)
     }
   }
 
+  // SEARCH + FILTER
   useEffect(() => {
     let filtered = registrations
 
@@ -63,7 +66,8 @@ export default function PaymentsPage() {
         (reg) =>
           reg.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
           reg.usn.toLowerCase().includes(searchTerm.toLowerCase()) ||
-          reg.team_name.toLowerCase().includes(searchTerm.toLowerCase()),
+          reg.phone.includes(searchTerm) ||
+          reg.utr.includes(searchTerm)
       )
     }
 
@@ -73,20 +77,11 @@ export default function PaymentsPage() {
     const monthStart = new Date(now.getFullYear(), now.getMonth(), 1)
 
     if (filterType === "today") {
-      filtered = filtered.filter((reg) => {
-        const regDate = new Date(reg.created_at)
-        return regDate >= today
-      })
+      filtered = filtered.filter((reg) => new Date(reg.created_at) >= today)
     } else if (filterType === "week") {
-      filtered = filtered.filter((reg) => {
-        const regDate = new Date(reg.created_at)
-        return regDate >= sevenDaysAgo
-      })
+      filtered = filtered.filter((reg) => new Date(reg.created_at) >= sevenDaysAgo)
     } else if (filterType === "month") {
-      filtered = filtered.filter((reg) => {
-        const regDate = new Date(reg.created_at)
-        return regDate >= monthStart
-      })
+      filtered = filtered.filter((reg) => new Date(reg.created_at) >= monthStart)
     }
 
     setFilteredRegistrations(filtered)
@@ -100,17 +95,17 @@ export default function PaymentsPage() {
   return (
     <div className="p-6 md:p-8 max-w-7xl">
       <div className="mb-8">
-        <h1 className="text-3xl font-bold text-black">Payments & Registrations</h1>
-        <p className="text-gray-600 mt-2">View all tournament registrations and payment details</p>
+        <h1 className="text-3xl font-bold text-black">Registrations (Admin Panel)</h1>
+        <p className="text-gray-600 mt-2">All manually paid registrations with UTR verification</p>
       </div>
 
-      {/* Search and Filter Bar */}
+      {/* SEARCH BAR */}
       <div className="flex flex-col md:flex-row gap-4 mb-6">
         <div className="flex-1 relative">
           <Search className="absolute left-3 top-3 text-gray-400" size={20} />
           <Input
             type="text"
-            placeholder="Search by name, USN, or team..."
+            placeholder="Search by name, USN, phone, or UTR..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="pl-10 h-10 border-gray-300"
@@ -130,38 +125,50 @@ export default function PaymentsPage() {
       </div>
 
       {loading ? (
-        <div className="text-center py-12">
-          <p className="text-gray-600">Loading registrations...</p>
-        </div>
+        <div className="text-center py-12 text-gray-600">Loading registrations...</div>
       ) : filteredRegistrations.length === 0 ? (
-        <div className="text-center py-12">
-          <p className="text-gray-600">No registrations found</p>
-        </div>
+        <div className="text-center py-12 text-gray-600">No registrations found</div>
       ) : (
         <>
-          {/* Desktop Table View */}
+          {/* DESKTOP TABLE */}
           <div className="hidden sm:block overflow-x-auto">
             <table className="w-full border-collapse">
               <thead>
                 <tr className="bg-black text-white">
-                  <th className="border border-gray-300 px-4 py-3 text-left text-sm font-semibold">Name</th>
-                  <th className="border border-gray-300 px-4 py-3 text-left text-sm font-semibold">USN</th>
-                  <th className="border border-gray-300 px-4 py-3 text-left text-sm font-semibold">Phone</th>
-                  <th className="border border-gray-300 px-4 py-3 text-left text-sm font-semibold">Team</th>
-                  <th className="border border-gray-300 px-4 py-3 text-left text-sm font-semibold">Payment ID</th>
-                  <th className="border border-gray-300 px-4 py-3 text-left text-sm font-semibold">Date</th>
+                  <th className="border px-4 py-3">Image</th>
+                  <th className="border px-4 py-3">Name</th>
+                  <th className="border px-4 py-3">USN</th>
+                  <th className="border px-4 py-3">Phone</th>
+                  <th className="border px-4 py-3">Dept</th>
+                  <th className="border px-4 py-3">Year</th>
+                  <th className="border px-4 py-3">Previously Played</th>
+                  <th className="border px-4 py-3">UTR</th>
+                  <th className="border px-4 py-3">Registered On</th>
                 </tr>
               </thead>
+
               <tbody>
                 {paginatedRegistrations.map((reg) => (
-                  <tr key={reg.id} className="hover:bg-gray-50 border-b border-gray-300">
-                    <td className="border border-gray-300 px-4 py-3 text-sm">{reg.name}</td>
-                    <td className="border border-gray-300 px-4 py-3 text-sm">{reg.usn}</td>
-                    <td className="border border-gray-300 px-4 py-3 text-sm">{reg.phone}</td>
-                    <td className="border border-gray-300 px-4 py-3 text-sm">{reg.team_name}</td>
-                    <td className="border border-gray-300 px-4 py-3 text-sm font-mono text-xs">{reg.payment_id}</td>
-                    <td className="border border-gray-300 px-4 py-3 text-sm">
-                      {new Date(reg.created_at).toLocaleDateString()}
+                  <tr key={reg.id} className="border-b hover:bg-gray-50">
+                    <td className="border px-4 py-2">
+                      <img
+                        src={reg.player_image || "/placeholder.svg"}
+                        className="w-16 h-16 rounded object-cover"
+                      />
+                    </td>
+                    <td className="border px-4 py-2">{reg.name}</td>
+                    <td className="border px-4 py-2">{reg.usn}</td>
+                    <td className="border px-4 py-2">{reg.phone}</td>
+                    <td className="border px-4 py-2">{reg.department}</td>
+                    <td className="border px-4 py-2">{reg.year}</td>
+                    <td className="border px-4 py-2">
+                      {reg.previously_played === "Yes"
+                        ? `Yes (${reg.played_for_team})`
+                        : "No"}
+                    </td>
+                    <td className="border px-4 py-2 font-mono">{reg.utr}</td>
+                    <td className="border px-4 py-2">
+                      {new Date(reg.created_at).toLocaleString()}
                     </td>
                   </tr>
                 ))}
@@ -169,41 +176,36 @@ export default function PaymentsPage() {
             </table>
           </div>
 
-          {/* Mobile Card View */}
+          {/* MOBILE VIEW */}
           <div className="sm:hidden space-y-4">
             {paginatedRegistrations.map((reg) => (
               <Card key={reg.id} className="border border-gray-300">
                 <CardContent className="pt-6 space-y-3">
-                  <div>
-                    <p className="text-sm text-gray-600">Name</p>
-                    <p className="font-semibold text-gray-900">{reg.name}</p>
-                  </div>
-                  <div>
-                    <p className="text-sm text-gray-600">USN</p>
-                    <p className="font-semibold text-gray-900">{reg.usn}</p>
-                  </div>
-                  <div>
-                    <p className="text-sm text-gray-600">Phone</p>
-                    <p className="font-semibold text-gray-900">{reg.phone}</p>
-                  </div>
-                  <div>
-                    <p className="text-sm text-gray-600">Team</p>
-                    <p className="font-semibold text-gray-900">{reg.team_name}</p>
-                  </div>
-                  <div>
-                    <p className="text-sm text-gray-600">Payment ID</p>
-                    <p className="font-mono text-xs text-gray-900 break-all">{reg.payment_id}</p>
-                  </div>
-                  <div>
-                    <p className="text-sm text-gray-600">Date</p>
-                    <p className="font-semibold text-gray-900">{new Date(reg.created_at).toLocaleDateString()}</p>
-                  </div>
+
+                  <img
+                    src={reg.player_image || "/placeholder.svg"}
+                    className="w-32 h-32 rounded-lg object-cover mx-auto border"
+                  />
+
+                  <p><b>Name:</b> {reg.name}</p>
+                  <p><b>USN:</b> {reg.usn}</p>
+                  <p><b>Phone:</b> {reg.phone}</p>
+                  <p><b>Department:</b> {reg.department}</p>
+                  <p><b>Year:</b> {reg.year}</p>
+                  <p><b>Previously Played:</b> 
+                    {reg.previously_played === "Yes"
+                      ? `Yes (${reg.played_for_team})`
+                      : "No"}
+                  </p>
+                  <p><b>UTR:</b> {reg.utr}</p>
+                  <p><b>Registered:</b> {new Date(reg.created_at).toLocaleString()}</p>
+
                 </CardContent>
               </Card>
             ))}
           </div>
 
-          {/* Pagination */}
+          {/* PAGINATION */}
           {totalPages > 1 && (
             <div className="flex items-center justify-center gap-4 mt-6">
               <Button
@@ -211,12 +213,11 @@ export default function PaymentsPage() {
                 size="icon"
                 disabled={currentPage === 1}
                 onClick={() => setCurrentPage(currentPage - 1)}
-                className="border-gray-300"
               >
                 <ChevronLeft size={20} />
               </Button>
 
-              <span className="text-gray-700">
+              <span>
                 Page {currentPage} of {totalPages}
               </span>
 
@@ -225,7 +226,6 @@ export default function PaymentsPage() {
                 size="icon"
                 disabled={currentPage === totalPages}
                 onClick={() => setCurrentPage(currentPage + 1)}
-                className="border-gray-300"
               >
                 <ChevronRight size={20} />
               </Button>

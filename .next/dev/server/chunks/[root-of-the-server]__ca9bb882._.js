@@ -46,12 +46,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2
 ;
 const supabaseUrl = ("TURBOPACK compile-time value", "https://plihpokokkeajjtogfso.supabase.co");
 const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
-if (!supabaseUrl || !supabaseServiceKey) {
-    console.error("Missing Supabase environment variables:");
-    if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
-    ;
-    if (!supabaseServiceKey) console.error("  - SUPABASE_SERVICE_ROLE_KEY is not set");
-}
+if (!supabaseUrl || !supabaseServiceKey) {}
 const supabase = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2f$supabase$2d$js$2f$dist$2f$module$2f$index$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$locals$3e$__["createClient"])(supabaseUrl || "https://placeholder.supabase.co", supabaseServiceKey || "placeholder-key");
 }),
 "[externals]/next/dist/server/app-render/after-task-async-storage.external.js [external] (next/dist/server/app-render/after-task-async-storage.external.js, cjs)", ((__turbopack_context__, module, exports) => {
@@ -73,43 +68,40 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$serv
 ;
 async function POST(request) {
     try {
-        console.log("[API] Save registration request received");
-        // Check if Supabase is configured
+        // Validate env
         if (!("TURBOPACK compile-time value", "https://plihpokokkeajjtogfso.supabase.co") || !process.env.SUPABASE_SERVICE_ROLE_KEY) {
-            console.error("[API] Supabase environment variables are not configured");
-            console.error("[API] NEXT_PUBLIC_SUPABASE_URL:", ("TURBOPACK compile-time truthy", 1) ? "Set" : "TURBOPACK unreachable");
-            console.error("[API] SUPABASE_SERVICE_ROLE_KEY:", process.env.SUPABASE_SERVICE_ROLE_KEY ? "Set" : "Missing");
             return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
-                error: "Server configuration error: Supabase credentials are missing. Please check your environment variables.",
-                details: "NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY must be set"
+                error: "Server configuration error: Supabase credentials missing.",
+                details: "Set NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY."
             }, {
                 status: 500
             });
         }
+        // Parse request
         let requestBody;
         try {
             requestBody = await request.json();
-            console.log("[API] Request body parsed successfully");
-        } catch (parseError) {
-            console.error("[API] Failed to parse request body:", parseError);
+        } catch  {
             return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
-                error: "Invalid request body",
-                details: "Could not parse JSON from request"
+                error: "Invalid JSON request format"
             }, {
                 status: 400
             });
         }
-        const { name, usn, phone, year, department, previously_played, played_for_team, player_image, payment_id, order_id } = requestBody;
-        // Validate required fields
-        if (!name || !usn || !phone || !year || !department || !previously_played || !player_image) {
-            const missingFields = [];
-            if (!name) missingFields.push("name");
-            if (!usn) missingFields.push("usn");
-            if (!phone) missingFields.push("phone");
-            if (!year) missingFields.push("year");
-            if (!department) missingFields.push("department");
-            if (!previously_played) missingFields.push("previously_played");
-            if (!player_image) missingFields.push("player_image");
+        const { name, usn, phone, year, department, previously_played, played_for_team, player_image, utr, payment_screenshot// ✅ ADDED
+         } = requestBody;
+        // Required fields check
+        const missingFields = [];
+        if (!name) missingFields.push("name");
+        if (!usn) missingFields.push("usn");
+        if (!phone) missingFields.push("phone");
+        if (!year) missingFields.push("year");
+        if (!department) missingFields.push("department");
+        if (!previously_played) missingFields.push("previously_played");
+        if (!player_image) missingFields.push("player_image");
+        if (!utr) missingFields.push("utr");
+        if (!payment_screenshot) missingFields.push("payment_screenshot"); // ✅ ADDED
+        if (missingFields.length > 0) {
             return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
                 error: "Missing required fields",
                 missingFields
@@ -117,8 +109,7 @@ async function POST(request) {
                 status: 400
             });
         }
-        // Insert into database
-        console.log("[API] Attempting to insert into Supabase...");
+        // Insert into DB
         const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$supabase$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["supabase"].from("registrations").insert([
             {
                 name,
@@ -129,37 +120,26 @@ async function POST(request) {
                 previously_played,
                 played_for_team: previously_played === "Yes" ? played_for_team : null,
                 player_image,
-                payment_id: payment_id || null,
-                order_id: order_id || null
+                utr,
+                payment_screenshot
             }
         ]).select();
         if (error) {
-            console.error("[API] Supabase insert error:", error);
-            console.error("[API] Error code:", error.code);
-            console.error("[API] Error message:", error.message);
-            console.error("[API] Error details:", JSON.stringify(error, null, 2));
             return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
-                error: "Failed to save registration to database",
-                details: error.message || "Unknown database error",
-                code: error.code,
-                hint: error.message?.includes("column") ? "Database schema mismatch. Please run the migration script to add missing columns." : error.message?.includes("permission") || error.message?.includes("policy") ? "Check your Supabase RLS (Row Level Security) policies. The 'Allow public inserts' policy should be enabled." : "Check your Supabase connection and table permissions."
+                error: "Failed to save registration",
+                details: error.message
             }, {
                 status: 500
             });
         }
-        console.log("[API] Registration saved successfully:", data);
         return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
             success: true,
             data
         });
     } catch (error) {
-        console.error("[API] Registration save error:", error);
-        console.error("[API] Error type:", error?.constructor?.name);
-        console.error("[API] Error stack:", error?.stack);
         return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
-            error: error?.message || "Failed to save registration",
-            details: error?.stack || "Unknown error occurred",
-            type: error?.constructor?.name || "Unknown"
+            error: "Unexpected server error",
+            details: error.message
         }, {
             status: 500
         });

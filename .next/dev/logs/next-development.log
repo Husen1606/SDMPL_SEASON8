@@ -1,1482 +1,231 @@
-[00:00:01.927] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
-[00:00:02.178] Server  LOG      ✓ Ready in 1560ms
-[00:00:19.291] Server  ERROR   Error: fetch failed
-    at context.fetch (D:\husen\SDMPL\node_modules\next\dist\server\web\sandbox\context.js:322:60)
-    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:556:23
-    at _handleRequest (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:910:24)
-    at _request (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:897:24)
-    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4732:225
-    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:626:42
-    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:638:11
-    at new Promise (<anonymous>)
-    at retryable (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:620:21)
-    at SupabaseAuthClient._refreshAccessToken (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4727:224)
-    at SupabaseAuthClient._callRefreshToken (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4883:48)
-    at SupabaseAuthClient.__loadSession (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4036:57)
-    at async SupabaseAuthClient._useSession (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:3966:28)
-    at async SupabaseAuthClient._emitInitialSession (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4509:16) {
-  
-}
-[00:00:19.598] Server  ERROR   Error: fetch failed
-    at context.fetch (D:\husen\SDMPL\node_modules\next\dist\server\web\sandbox\context.js:322:60)
-    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:556:23
-    at _handleRequest (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:910:24)
-    at _request (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:897:24)
-    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4732:225
-    at async D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:626:36 {
-  
-}
-[00:00:20.046] Server  ERROR   Error: fetch failed
-    at context.fetch (D:\husen\SDMPL\node_modules\next\dist\server\web\sandbox\context.js:322:60)
-    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:556:23
-    at _handleRequest (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:910:24)
-    at _request (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:897:24)
-    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4732:225
-    at async D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:626:36 {
-  
-}
-[00:00:20.894] Server  ERROR   Error: fetch failed
-    at context.fetch (D:\husen\SDMPL\node_modules\next\dist\server\web\sandbox\context.js:322:60)
-    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:556:23
-    at _handleRequest (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:910:24)
-    at _request (D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:897:24)
-    at D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:4732:225
-    at async D:\husen\SDMPL\.next\dev\server\edge\chunks\node_modules_@supabase_auth-js_dist_module_33c852e9._.js:626:36 {
-  
-}
-[00:00:27.990] Server  LOG      ○ Compiling /admin/dashboard ...
-[00:00:33.586] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:36.155] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:36.155] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
-[00:00:36.155] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138188130}
-[00:00:48.753] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138200726}
-[00:01:12.065] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138224029}
-[00:02:03.356] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138275336}
-[00:02:22.326] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138294303}
-[00:02:57.640] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:02:59.116] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:02:59.117] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:02:59.117] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138331093}
-[00:05:58.665] Server  LOG      ✓ Compiled in 535ms
-[00:06:11.391] Server  LOG      ✓ Compiled in 448ms
-[00:06:13.640] Server  LOG      ✓ Compiled in 159ms
-[00:06:15.839] Server  LOG      ✓ Compiled in 230ms
-[00:06:39.279] Server  LOG      ✓ Compiled in 392ms
-[00:06:52.104] Server  LOG      ✓ Compiled in 502ms
-[00:06:54.656] Server  LOG      ✓ Compiled in 203ms
-[00:09:57.323] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138749300}
-[00:10:03.101] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138754996}
-[00:10:05.577] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138757546}
-[00:10:15.540] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138767517}
-[00:10:17.801] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138769769}
-[00:10:20.882] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138772804}
-[00:10:53.118] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138805076}
-[00:11:08.098] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138819904}
-[00:13:21.800] Server  LOG      ✓ Compiled in 106ms
-[00:13:24.425] Server  LOG      ✓ Compiled in 103ms
-[00:13:27.198] Server  LOG      ✓ Compiled in 259ms
-[00:13:55.754] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763138987717}
-[00:19:04.685] Server  LOG      ✓ Compiled in 183ms
-[00:19:06.140] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763139298022}
-[00:19:12.416] Server  LOG      ✓ Compiled in 305ms
-[00:19:15.098] Server  LOG      ✓ Compiled in 196ms
-[00:19:18.119] Server  LOG      ✓ Compiled in 205ms
-[00:19:21.201] Server  LOG      ✓ Compiled in 245ms
-[00:19:53.834] Server  LOG      ✓ Compiled in 623ms
-[00:20:06.866] Server  LOG      ✓ Compiled in 405ms
-[00:20:17.599] Server  LOG      ✓ Compiled in 211ms
-[00:20:34.500] Server  LOG      ✓ Compiled in 420ms
-[00:21:24.521] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:21:25.978] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:21:25.979] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
-[00:21:25.979] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763139437957}
-[00:23:08.605] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763139540566}
-[00:23:37.246] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763139569137}
-[00:24:01.494] Server  LOG     [API] Image uploaded successfully: {}
-[00:24:01.609] Browser LOG     [Payment] Creating Razorpay order...
-[00:24:03.340] Server  ERROR   Order creation error: {}
-[00:24:03.453] Browser ERROR   [Payment] Registration error: {}
-[00:25:00.824] Server  LOG      ✓ Compiled in 96ms
-[00:29:25.211] Server  LOG      ✓ Compiled in 91ms
-[00:29:27.262] Server  LOG      ✓ Compiled in 80ms
-[00:29:29.481] Server  LOG      ✓ Compiled in 83ms
-[00:29:31.670] Server  LOG      ✓ Compiled in 107ms
-[00:29:33.926] Server  LOG      ✓ Compiled in 98ms
-[00:29:36.211] Server  LOG      ✓ Compiled in 108ms
-[00:29:36.709] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:36.709] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:38.532] Server  LOG      ✓ Compiled in 107ms
-[00:29:38.708] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:38.708] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:42.832] Server  LOG      ✓ Compiled in 220ms
-[00:29:42.946] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:43.710] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:47.010] Server  LOG      ✓ Compiled in 183ms
-[00:29:47.119] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:47.712] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:51.266] Server  LOG      ✓ Compiled in 225ms
-[00:29:51.714] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:51.714] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:53.529] Server  LOG      ✓ Compiled in 128ms
-[00:29:53.714] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:53.714] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:55.929] Server  LOG      ✓ Compiled in 105ms
-[00:29:56.717] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:56.718] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:58.712] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:29:58.712] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:02.139] Server  LOG      ✓ Compiled in 88ms
-[00:30:02.712] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:02.712] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:05.472] Server  LOG      ✓ Compiled in 216ms
-[00:30:05.582] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:05.712] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:10.070] Server  LOG      ✓ Compiled in 277ms
-[00:30:10.180] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:10.698] Server  ERROR    ⨯ ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-
-
-[00:30:10.725] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:10.827] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:11.709] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:12.290] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:12.545] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:12.712] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:12.712] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:13.531] Browser ERROR   uncaughtError: Error: ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-
-
-[00:30:14.720] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:14.720] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:14.720] Browser ERROR   ./app/register/page.tsx:274:13
-Ecmascript file had an error
-  272 |
-  273 |       const razorpayConfig = await getRazorpayConfig()
-> 274 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  275 |       if (!razorpayConfig.key) {
-  276 |         throw new Error("Razorpay key not configured")
-  277 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:16.118] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:16.118] Browser ERROR   ./app/register/page.tsx:275:13
-Ecmascript file had an error
-  273 |
-  274 |       const razorpayConfig = await getRazorpayConfig()
-> 275 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  276 |       if (!razorpayConfig.key) {
-  277 |         throw new Error("Razorpay key not configured")
-  278 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:16.711] Browser ERROR   ./app/register/page.tsx:273:13
-Ecmascript file had an error
-  271 |
-  272 |       const razorpayConfig = await getRazorpayConfig()
-> 273 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  274 |       if (!razorpayConfig.key) {
-  275 |         throw new Error("Razorpay key not configured")
-  276 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:16.716] Browser ERROR   ./app/register/page.tsx:274:13
-Ecmascript file had an error
-  272 |
-  273 |       const razorpayConfig = await getRazorpayConfig()
-> 274 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  275 |       if (!razorpayConfig.key) {
-  276 |         throw new Error("Razorpay key not configured")
-  277 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:16.716] Browser ERROR   ./app/register/page.tsx:273:13
-Ecmascript file had an error
-  271 |
-  272 |       const razorpayConfig = await getRazorpayConfig()
-> 273 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  274 |       if (!razorpayConfig.key) {
-  275 |         throw new Error("Razorpay key not configured")
-  276 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:18.720] Browser ERROR   ./app/register/page.tsx:272:13
-Ecmascript file had an error
-  270 |
-  271 |       const razorpayConfig = await getRazorpayConfig()
-> 272 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  273 |       if (!razorpayConfig.key) {
-  274 |         throw new Error("Razorpay key not configured")
-  275 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:18.724] Browser ERROR   ./app/register/page.tsx:272:13
-Ecmascript file had an error
-  270 |
-  271 |       const razorpayConfig = await getRazorpayConfig()
-> 272 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  273 |       if (!razorpayConfig.key) {
-  274 |         throw new Error("Razorpay key not configured")
-  275 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:21.719] Browser ERROR   ./app/register/page.tsx:271:13
-Ecmascript file had an error
-  269 |
-  270 |       const razorpayConfig = await getRazorpayConfig()
-> 271 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  272 |       if (!razorpayConfig.key) {
-  273 |         throw new Error("Razorpay key not configured")
-  274 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:21.720] Browser ERROR   ./app/register/page.tsx:271:13
-Ecmascript file had an error
-  269 |
-  270 |       const razorpayConfig = await getRazorpayConfig()
-> 271 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  272 |       if (!razorpayConfig.key) {
-  273 |         throw new Error("Razorpay key not configured")
-  274 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:23.708] Browser ERROR   ./app/register/page.tsx:270:13
-Ecmascript file had an error
-  268 |
-  269 |       const razorpayConfig = await getRazorpayConfig()
-> 270 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  271 |       if (!razorpayConfig.key) {
-  272 |         throw new Error("Razorpay key not configured")
-  273 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:23.710] Browser ERROR   ./app/register/page.tsx:270:13
-Ecmascript file had an error
-  268 |
-  269 |       const razorpayConfig = await getRazorpayConfig()
-> 270 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  271 |       if (!razorpayConfig.key) {
-  272 |         throw new Error("Razorpay key not configured")
-  273 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:26.710] Browser ERROR   ./app/register/page.tsx:269:13
-Ecmascript file had an error
-  267 |
-  268 |       const razorpayConfig = await getRazorpayConfig()
-> 269 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  270 |       if (!razorpayConfig.key) {
-  271 |         throw new Error("Razorpay key not configured")
-  272 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:26.710] Browser ERROR   ./app/register/page.tsx:269:13
-Ecmascript file had an error
-  267 |
-  268 |       const razorpayConfig = await getRazorpayConfig()
-> 269 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  270 |       if (!razorpayConfig.key) {
-  271 |         throw new Error("Razorpay key not configured")
-  272 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:28.708] Browser ERROR   ./app/register/page.tsx:268:13
-Ecmascript file had an error
-  266 |
-  267 |       const razorpayConfig = await getRazorpayConfig()
-> 268 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  269 |       if (!razorpayConfig.key) {
-  270 |         throw new Error("Razorpay key not configured")
-  271 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:28.709] Browser ERROR   ./app/register/page.tsx:268:13
-Ecmascript file had an error
-  266 |
-  267 |       const razorpayConfig = await getRazorpayConfig()
-> 268 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  269 |       if (!razorpayConfig.key) {
-  270 |         throw new Error("Razorpay key not configured")
-  271 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:30.715] Browser ERROR   ./app/register/page.tsx:267:13
-Ecmascript file had an error
-  265 |
-  266 |       const razorpayConfig = await getRazorpayConfig()
-> 267 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  268 |       if (!razorpayConfig.key) {
-  269 |         throw new Error("Razorpay key not configured")
-  270 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:30.717] Browser ERROR   ./app/register/page.tsx:267:13
-Ecmascript file had an error
-  265 |
-  266 |       const razorpayConfig = await getRazorpayConfig()
-> 267 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  268 |       if (!razorpayConfig.key) {
-  269 |         throw new Error("Razorpay key not configured")
-  270 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:33.712] Browser ERROR   ./app/register/page.tsx:266:13
-Ecmascript file had an error
-  264 |
-  265 |       const razorpayConfig = await getRazorpayConfig()
-> 266 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  267 |       if (!razorpayConfig.key) {
-  268 |         throw new Error("Razorpay key not configured")
-  269 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:33.715] Browser ERROR   ./app/register/page.tsx:266:13
-Ecmascript file had an error
-  264 |
-  265 |       const razorpayConfig = await getRazorpayConfig()
-> 266 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  267 |       if (!razorpayConfig.key) {
-  268 |         throw new Error("Razorpay key not configured")
-  269 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:35.714] Browser ERROR   ./app/register/page.tsx:265:13
-Ecmascript file had an error
-  263 |
-  264 |       const razorpayConfig = await getRazorpayConfig()
-> 265 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  266 |       if (!razorpayConfig.key) {
-  267 |         throw new Error("Razorpay key not configured")
-  268 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:35.716] Browser ERROR   ./app/register/page.tsx:265:13
-Ecmascript file had an error
-  263 |
-  264 |       const razorpayConfig = await getRazorpayConfig()
-> 265 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  266 |       if (!razorpayConfig.key) {
-  267 |         throw new Error("Razorpay key not configured")
-  268 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:38.712] Browser ERROR   ./app/register/page.tsx:264:13
-Ecmascript file had an error
-  262 |
-  263 |       const razorpayConfig = await getRazorpayConfig()
-> 264 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  265 |       if (!razorpayConfig.key) {
-  266 |         throw new Error("Razorpay key not configured")
-  267 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:38.713] Browser ERROR   ./app/register/page.tsx:264:13
-Ecmascript file had an error
-  262 |
-  263 |       const razorpayConfig = await getRazorpayConfig()
-> 264 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  265 |       if (!razorpayConfig.key) {
-  266 |         throw new Error("Razorpay key not configured")
-  267 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:40.707] Browser ERROR   ./app/register/page.tsx:263:13
-Ecmascript file had an error
-  261 |
-  262 |       const razorpayConfig = await getRazorpayConfig()
-> 263 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  264 |       if (!razorpayConfig.key) {
-  265 |         throw new Error("Razorpay key not configured")
-  266 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:40.709] Browser ERROR   ./app/register/page.tsx:263:13
-Ecmascript file had an error
-  261 |
-  262 |       const razorpayConfig = await getRazorpayConfig()
-> 263 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  264 |       if (!razorpayConfig.key) {
-  265 |         throw new Error("Razorpay key not configured")
-  266 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:43.706] Browser ERROR   ./app/register/page.tsx:262:13
-Ecmascript file had an error
-  260 |
-  261 |       const razorpayConfig = await getRazorpayConfig()
-> 262 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  263 |       if (!razorpayConfig.key) {
-  264 |         throw new Error("Razorpay key not configured")
-  265 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:43.706] Browser ERROR   ./app/register/page.tsx:262:13
-Ecmascript file had an error
-  260 |
-  261 |       const razorpayConfig = await getRazorpayConfig()
-> 262 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  263 |       if (!razorpayConfig.key) {
-  264 |         throw new Error("Razorpay key not configured")
-  265 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:45.715] Browser ERROR   ./app/register/page.tsx:260:13
-Ecmascript file had an error
-  258 |
-  259 |       const razorpayConfig = await getRazorpayConfig()
-> 260 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  261 |       if (!razorpayConfig.key) {
-  262 |         throw new Error("Razorpay key not configured")
-  263 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:45.717] Browser ERROR   ./app/register/page.tsx:260:13
-Ecmascript file had an error
-  258 |
-  259 |       const razorpayConfig = await getRazorpayConfig()
-> 260 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  261 |       if (!razorpayConfig.key) {
-  262 |         throw new Error("Razorpay key not configured")
-  263 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:48.712] Browser ERROR   ./app/register/page.tsx:259:13
-Ecmascript file had an error
-  257 |
-  258 |       const razorpayConfig = await getRazorpayConfig()
-> 259 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  260 |       if (!razorpayConfig.key) {
-  261 |         throw new Error("Razorpay key not configured")
-  262 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:48.713] Browser ERROR   ./app/register/page.tsx:259:13
-Ecmascript file had an error
-  257 |
-  258 |       const razorpayConfig = await getRazorpayConfig()
-> 259 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  260 |       if (!razorpayConfig.key) {
-  261 |         throw new Error("Razorpay key not configured")
-  262 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:51.706] Browser ERROR   ./app/register/page.tsx:259:13
-Ecmascript file had an error
-  257 |
-  258 |       const razorpayConfig = await getRazorpayConfig()
-> 259 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  260 |       if (!razorpayConfig.key) {
-  261 |         throw new Error("Razorpay key not configured")
-  262 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:30:51.713] Browser ERROR   ./app/register/page.tsx:259:13
-Ecmascript file had an error
-  257 |
-  258 |       const razorpayConfig = await getRazorpayConfig()
-> 259 |       const razorpayConfig = await getRazorpayConfig()
-      |             ^^^^^^^^^^^^^^
-  260 |       if (!razorpayConfig.key) {
-  261 |         throw new Error("Razorpay key not configured")
-  262 |       }
-
-the name `razorpayConfig` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:31:03.092] Server  LOG      ✓ Compiled in 62ms
-[00:31:06.216] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:31:08.711] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:31:08.711] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
-[00:31:08.711] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140019697}
-[00:31:28.118] Server  LOG      ✓ Compiled in 83ms
-[00:31:30.809] Server  LOG      ✓ Compiled in 172ms
-[00:31:35.408] Server  LOG      ✓ Compiled in 151ms
-[00:31:40.408] Server  LOG      ✓ Compiled in 66ms
-[00:31:42.838] Server  LOG      ✓ Compiled in 117ms
-[00:31:45.302] Server  LOG      ✓ Compiled in 84ms
-[00:31:51.205] Server  LOG      ✓ Compiled in 260ms
-[00:31:54.267] Server  LOG      ✓ Compiled in 86ms
-[00:31:55.303] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:31:56.101] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:31:56.718] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:31:56.718] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
-[00:31:56.718] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140068614}
-[00:31:57.636] Server  LOG      ✓ Compiled in 82ms
-[00:31:57.715] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:31:57.715] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
-[00:31:57.715] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140069061}
-[00:32:00.262] Server  LOG      ✓ Compiled in 80ms
-[00:32:02.974] Server  LOG      ✓ Compiled in 79ms
-[00:32:05.601] Server  LOG      ✓ Compiled in 50ms
-[00:34:08.307] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:34:09.562] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:34:09.562] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
-[00:34:09.562] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140201537}
-[00:34:18.165] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140210147}
-[00:34:25.923] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140217903}
-[00:35:08.233] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140260211}
-[00:35:25.303] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140277281}
-[00:38:30.187] Server  LOG      ✓ Compiled in 158ms
-[00:39:02.421] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140494405}
-[00:39:16.644] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:39:16.898] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:39:16.898] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/login","route":"/admin/login"}
-[00:39:16.898] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140508874}
-[00:39:39.247] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:39:39.833] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:39:39.833] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:39:39.833] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140531817}
-[00:39:49.400] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763140541318}
+[00:00:01.437] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:01.647] Server  LOG      ✓ Ready in 1165ms
+[00:00:18.947] Server  LOG      ○ Compiling / ...
+[00:00:20.979] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:22.204] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:22.204] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:22.204] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763574851902}
+[00:00:29.176] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763574858823}
+[00:00:38.057] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763574867736}
+[00:00:39.954] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763574869593}
+[00:02:47.002] Server  LOG      ✓ Compiled in 123ms
+[00:03:30.310] Server  LOG      ✓ Compiled in 102ms
+[00:03:40.739] Server  LOG      ✓ Compiled in 84ms
+[00:03:55.077] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:56.106] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:56.106] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[00:03:56.106] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763575065800}
+[00:08:48.817] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=111234567898 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=111234567898","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763575358499}
+[00:16:40.292] Server  LOG      ✓ Compiled in 195ms
+[00:20:07.632] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:08.632] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:20:08.632] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/check-status","route":"/check-status"}
+[00:20:08.632] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/check-status color: rgb(120, 120, 120) color: inherit {"dp":"/check-status","o":"http://localhost:3000/check-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576038327}
+[00:20:10.582] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:11.047] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:20:11.047] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/success","route":"/success"}
+[00:20:11.047] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=111234567898 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=111234567898","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576040739}
+[00:23:18.463] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:18.918] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:23:18.918] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/login","route":"/admin/login"}
+[00:23:18.918] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576228615}
+[00:23:42.035] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576251720}
+[00:23:48.026] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576257712}
+[00:26:41.679] Server  LOG      ✓ Compiled in 99ms
+[00:31:20.728] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./app/admin/payments/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:31:20.731] Server  LOG      ✓ Compiled in 161ms
+[00:31:22.283] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:26.348] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:31:26.348] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payments","route":"/admin/payments"}
+[00:31:26.348] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576715137}
+[00:34:48.583] Server  LOG      ✓ Compiled in 96ms
+[00:34:58.691] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576928378}
+[00:35:00.033] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576929723}
+[00:35:08.462] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576938154}
+[00:35:10.056] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576939752}
+[00:35:13.572] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576943267}
+[00:35:15.498] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576945185}
+[00:35:22.604] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./app/admin/payments/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:35:22.619] Server  LOG      ✓ Compiled in 54ms
+[00:35:23.596] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:35:26.339] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:35:26.340] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payments","route":"/admin/payments"}
+[00:35:26.340] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576955514}
+[00:35:27.932] Server  LOG      ✓ Compiled in 77ms
+[00:37:26.627] Server  LOG      ✓ Compiled in 83ms
+[00:37:28.714] Server  LOG      ✓ Compiled in 94ms
+[00:37:29.342] Browser ERROR   ./app/admin/payments/page.tsx:1:2
+Parsing ecmascript source code failed
+> 1 | C"use client"
+    |  ^^^^^^^^^^^^
+  2 |
+  3 | import { useEffect, useState } from "react"
+  4 | import { Card, CardContent } from "@/components/ui/card"
+
+Expected ';', '}' or <eof>
+
+Import traces:
+  Client Component Browser:
+    ./app/admin/payments/page.tsx [Client Component Browser]
+    ./app/admin/payments/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/admin/payments/page.tsx [Client Component SSR]
+    ./app/admin/payments/page.tsx [Server Component]
+[00:37:30.646] Server  LOG      ✓ Compiled in 138ms
+[00:37:31.334] Browser ERROR   ./app/admin/payments/page.tsx:2:1
+Ecmascript file had an error
+  1 | C
+> 2 | "use client"
+    | ^^^^^^^^^^^^
+  3 |
+  4 | import { useEffect, useState } from "react"
+  5 | import { Card, CardContent } from "@/components/ui/card"
+
+The "use client" directive must be placed before other expressions. Move it to the top of the file to resolve this issue.
+[00:37:31.334] Browser ERROR   ./app/admin/payments/page.tsx:4:10
+Ecmascript file had an error
+  2 | "use client"
+  3 |
+> 4 | import { useEffect, useState } from "react"
+    |          ^^^^^^^^^
+  5 | import { Card, CardContent } from "@/components/ui/card"
+  6 | import { Input } from "@/components/ui/input"
+  7 | import { Button } from "@/components/ui/button"
+
+You're importing a component that needs `useEffect`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:37:31.334] Browser ERROR   ./app/admin/payments/page.tsx:4:21
+Ecmascript file had an error
+  2 | "use client"
+  3 |
+> 4 | import { useEffect, useState } from "react"
+    |                     ^^^^^^^^
+  5 | import { Card, CardContent } from "@/components/ui/card"
+  6 | import { Input } from "@/components/ui/input"
+  7 | import { Button } from "@/components/ui/button"
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:37:32.804] Server  LOG      ✓ Compiled in 89ms
+[00:37:33.909] Server  LOG      ✓ Compiled in 54ms
+[00:37:34.018] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./app/admin/payments/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:37:34.335] Browser ERROR   uncaughtError: Error: Could not parse module '[project]/app/admin/payments/page.tsx'
+
+Expected ';', '}' or <eof>
+[00:37:34.578] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:37:37.333] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:37:37.333] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payments","route":"/admin/payments"}
+[00:37:37.333] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577086112}
+[00:38:57.260] Server  LOG      ✓ Compiled in 183ms
+[00:39:26.360] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577196045}
+[00:39:28.222] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577197907}
+[00:39:41.049] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577210745}
+[00:39:43.811] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577213494}
+[00:39:44.614] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577214308}
+[00:39:50.635] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577220328}
+[00:46:04.445] Server  LOG      ✓ Compiled in 253ms
+[00:46:41.248] Server  LOG      ✓ Compiled in 123ms
+[00:46:46.127] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577635815}
+[00:47:29.571] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577679259}
+[00:47:34.411] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577684098}
+[00:47:36.145] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577685835}
+[00:47:41.166] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577690846}
+[00:47:42.522] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577692213}
+[00:56:37.950] Server  LOG      ✓ Compiled in 421ms
+[00:57:12.772] Server  LOG      ✓ Compiled in 160ms
+[00:57:19.316] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763578268996}
+[00:57:49.467] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763578299162}
+[00:57:51.684] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763578301381}
+[00:58:25.195] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:58:26.366] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:58:26.366] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[00:58:26.366] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763578336048}
+[01:05:23.031] Server  LOG      ✓ Compiled in 106ms
+[01:05:23.329] Browser ERROR   uncaughtError: ReferenceError: screenshotPreview is not defined
+[01:05:38.012] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[01:05:38.039] Server  LOG      ✓ Compiled in 89ms
+[01:05:39.238] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:05:43.339] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:05:43.339] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[01:05:43.340] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763578772571}
+[01:07:47.426] Server  LOG      ✓ Compiled in 111ms
+[01:12:41.162] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=987654321876 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=987654321876","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579190837}
+[01:14:48.847] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:14:49.840] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:14:49.840] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[01:14:49.840] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579319537}
+[01:14:51.050] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579320748}
+[01:15:47.238] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579376927}
+[01:16:02.154] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579391848}
+[01:17:22.719] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579472415}
+[01:17:28.706] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579478396}
+[01:21:43.977] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:21:45.275] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:21:45.275] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[01:21:45.275] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579734965}
+[01:22:19.258] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=876543276543 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=876543276543","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579768927}
+[01:22:24.154] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:22:25.084] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:22:25.084] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payment-screenshots","route":"/admin/payment-screenshots"}
+[01:22:25.085] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579774775}
+[01:23:21.931] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579831544}
+[01:23:57.339] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=098765438765 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=098765438765","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579867003}
+[01:24:00.253] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:24:00.737] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:24:00.738] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payment-screenshots","route":"/admin/payment-screenshots"}
+[01:24:00.738] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579870433}
+[01:30:04.326] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580233942}
+[01:30:54.846] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=098765409876 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=098765409876","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580284498}
+[01:31:06.706] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:31:07.770] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:31:07.770] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payment-screenshots","route":"/admin/payment-screenshots"}
+[01:31:07.770] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580297468}
+[01:31:24.314] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580314009}
+[01:31:38.948] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580328632}
+[01:32:29.898] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:32:30.798] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:32:30.799] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payment-screenshots","route":"/admin/payment-screenshots"}
+[01:32:30.799] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580380495}
+[01:32:34.256] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580383918}
+[01:32:46.995] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580396688}
+[01:32:52.547] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580402235}
+[01:32:55.726] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580405422}
+[01:57:39.149] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763581888814}
+[01:57:42.486] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763581892178}
+[01:57:55.113] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763581904804}
+[02:01:12.435] Server  LOG      ✓ Compiled in 183ms
+[02:04:27.546] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=876543218765 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=876543218765","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582297201}
+[02:05:56.616] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582386302}
+[02:06:09.012] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582398709}
+[02:06:11.882] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582401578}
+[02:09:09.191] Server  LOG      ✓ Compiled in 189ms
+[02:10:53.879] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:10:54.210] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:10:54.210] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/update-status","route":"/admin/update-status"}
+[02:10:54.210] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582683899}
+[02:13:42.950] Server  LOG      ✓ Compiled in 154ms
+[02:13:58.862] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:13:59.987] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:13:59.987] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/update-status","route":"/admin/update-status"}
+[02:13:59.987] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582869684}
+[02:17:03.288] Server  LOG      ✓ Compiled in 186ms
+[02:18:52.477] Server  LOG      ✓ Compiled in 58ms
+[02:18:54.551] Server  LOG      ✓ Compiled in 65ms
+[02:19:11.689] Server  LOG      ✓ Compiled in 164ms
+[02:19:27.222] Server  LOG      ✓ Compiled in 99ms
+[02:19:29.137] Server  LOG      ✓ Compiled in 177ms
+[02:20:18.517] Server  LOG      ✓ Compiled in 67ms
+[02:20:26.462] Server  LOG      ✓ Compiled in 97ms
+[02:20:28.169] Server  LOG      ✓ Compiled in 90ms
+[02:20:29.242] Server  LOG      ✓ Compiled in 90ms
+[02:22:34.655] Server  LOG      ✓ Compiled in 78ms
+[02:22:35.338] Browser ERROR   uncaughtError: ReferenceError: handleSubmit is not defined
+[02:23:48.599] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[02:23:48.614] Server  LOG      ✓ Compiled in 117ms
+[02:23:49.334] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763583458550}
+[02:23:53.168] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:23:53.168] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/update-status","route":"/admin/update-status"}
+[02:23:53.168] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763583462850}

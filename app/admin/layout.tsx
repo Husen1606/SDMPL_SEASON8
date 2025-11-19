@@ -1,6 +1,6 @@
 import type React from "react"
 import Link from "next/link"
-import { BarChart3, CreditCard } from "lucide-react"
+import { BarChart3, CreditCard, CheckCircle, Image as ImageIcon } from "lucide-react"
 import AdminLogout from "@/components/admin-logout"
 import { createClient } from "@/lib/supabase-server"
 import { redirect } from "next/navigation"
@@ -33,12 +33,10 @@ export default async function AdminLayout({ children }: { children: React.ReactN
             </Link>
 
             <div className="hidden md:flex gap-6 items-center">
-              <Link href="/admin/dashboard" className="text-gray-300 hover:text-white transition-colors">
-                Dashboard
-              </Link>
-              <Link href="/admin/payments" className="text-gray-300 hover:text-white transition-colors">
-                Payments
-              </Link>
+              <Link href="/admin/dashboard" className="text-gray-300 hover:text-white">Dashboard</Link>
+              <Link href="/admin/payments" className="text-gray-300 hover:text-white">Payments</Link>
+              <Link href="/admin/update-status" className="text-gray-300 hover:text-white">Update Payment Status</Link>
+              <Link href="/admin/payment-screenshots" className="text-gray-300 hover:text-white">Payment Screenshots</Link>
             </div>
 
             <AdminLogout />
@@ -49,20 +47,27 @@ export default async function AdminLayout({ children }: { children: React.ReactN
       <div className="flex flex-1">
         <aside className="hidden md:block w-64 bg-gray-50 border-r border-gray-300 p-6">
           <div className="space-y-4">
-            <Link
-              href="/admin/dashboard"
-              className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-200 transition-colors text-gray-900"
-            >
+
+            <Link href="/admin/dashboard" className="flex items-center gap-3 px-4 py-3 hover:bg-gray-200 rounded-lg">
               <BarChart3 size={20} />
               Dashboard
             </Link>
-            <Link
-              href="/admin/payments"
-              className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-200 transition-colors text-gray-900"
-            >
+
+            <Link href="/admin/payments" className="flex items-center gap-3 px-4 py-3 hover:bg-gray-200 rounded-lg">
               <CreditCard size={20} />
               Payments
             </Link>
+
+            <Link href="/admin/update-status" className="flex items-center gap-3 px-4 py-3 hover:bg-gray-200 rounded-lg">
+              <CheckCircle size={20} />
+              Update Payment Status
+            </Link>
+
+            <Link href="/admin/payment-screenshots" className="flex items-center gap-3 px-4 py-3 hover:bg-gray-200 rounded-lg">
+              <ImageIcon size={20} />
+              Payment Screenshots
+            </Link>
+
           </div>
         </aside>
 
