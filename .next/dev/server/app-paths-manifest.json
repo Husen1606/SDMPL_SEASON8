@@ -1,16 +1,11 @@
 {
-  "/_not-found/page": "app/_not-found/page.js",
   "/admin/dashboard/page": "app/admin/dashboard/page.js",
   "/admin/login/page": "app/admin/login/page.js",
   "/admin/payment-screenshots/page": "app/admin/payment-screenshots/page.js",
   "/admin/payments/page": "app/admin/payments/page.js",
   "/admin/update-status/page": "app/admin/update-status/page.js",
-  "/api/admin/add-utr/route": "app/api/admin/add-utr/route.js",
   "/api/admin/admin-utrs/route": "app/api/admin/admin-utrs/route.js",
   "/api/admin/status-list/route": "app/api/admin/status-list/route.js",
-  "/api/save-registration/route": "app/api/save-registration/route.js",
-  "/api/upload-image/route": "app/api/upload-image/route.js",
-  "/api/upload-screenshot/route": "app/api/upload-screenshot/route.js",
   "/page": "app/page.js",
   "/register/page": "app/register/page.js",
   "/success/page": "app/success/page.js"

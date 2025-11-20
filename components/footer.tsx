@@ -15,7 +15,7 @@ export default function Footer() {
                 <span className="font-bold text-black text-xl">🏏</span>
               </div>
               <div>
-                <span className="text-xl font-bold text-white">SDMPL</span>
+                <span className="text-xl font-bold text-white">SDMPL Season 8</span>
                 <span className="text-xs text-gray-400 block">Cricket Tournament</span>
               </div>
             </Link>
@@ -64,9 +64,15 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
-                <span className="text-gray-400 text-sm">
-                  SDM College, Ujire, Karnataka, India
+                <span >
+                  <a
+                    href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu"
+                    className="text-gray-400 hover:text-white transition-colors text-sm"
+                  >
+                    SDM College of Engineering and Technology, Dharwad, Karnataka, India
+                  </a>
                 </span>
+
               </li>
             </ul>
           </div>

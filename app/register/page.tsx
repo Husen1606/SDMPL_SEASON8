@@ -12,7 +12,6 @@ import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
 import { toast } from "sonner"
 
-const MAX_IMAGE_SIZE = 2 * 1024 * 1024 // 2 MB
 const AMOUNT = 300
 
 export default function RegisterPage() {
@@ -50,25 +49,28 @@ export default function RegisterPage() {
     }
   }
 
-  const handleImageChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0]
-    if (!file) return
+  const MAX_PHOTO_SIZE = 1.5 * 1024 * 1024; // 1.5 MB
 
-    if (file.size > MAX_IMAGE_SIZE) {
-      toast.error("Image must be less than 2 MB")
-      return
+  const handleImageChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+
+    if (file.size > MAX_PHOTO_SIZE) {
+      toast.error("Image must be less than 1.5 MB");
+      return;
     }
 
     if (!file.type.startsWith("image/")) {
-      toast.error("Invalid image file")
-      return
+      toast.error("Invalid image file");
+      return;
     }
 
-    setSelectedFile(file)
-    const reader = new FileReader()
-    reader.onload = (event) => setImagePreview(event.target?.result as string)
-    reader.readAsDataURL(file)
-  }
+    setSelectedFile(file);
+    const reader = new FileReader();
+    reader.onload = (event) => setImagePreview(event.target?.result as string);
+    reader.readAsDataURL(file);
+  };
+
 
   const handleSelectChange = (name: string, value: string) => {
     setFormData((prev) => ({ ...prev, [name]: value }))
@@ -183,6 +185,19 @@ export default function RegisterPage() {
 
     setLoading(false)
   }
+
+  const handleUPIPayment = () => {
+    const amount = AMOUNT;
+    const upiId = "9353718357@ybl"; // <-- your UPI ID here
+    const name = "SDMPL Registration";
+    const txnRef = `SDMPL_${Date.now()}`; // unique reference
+
+    const url = `upi://pay?pa=${upiId}&pn=${encodeURIComponent(
+      name
+    )}&am=${amount}&cu=INR&tn=${encodeURIComponent("SDMPL Tournament Fee")}&tr=${txnRef}`;
+
+    window.location.href = url;
+  };
 
 
   const years = ["1", "2", "3", "4"]
@@ -326,6 +341,13 @@ export default function RegisterPage() {
                 )}
               </div>
 
+              <Button
+                type="button"
+                className="w-full bg-green-600 text-white text-lg py-6"
+                onClick={() => handleUPIPayment()}
+              >
+                Pay ₹300 via UPI
+              </Button>
 
               {/* PAYMENT DONE BUTTON */}
               <Button

@@ -1,231 +1,538 @@
-[00:00:01.437] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
-[00:00:01.647] Server  LOG      ✓ Ready in 1165ms
-[00:00:18.947] Server  LOG      ○ Compiling / ...
-[00:00:20.979] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:22.204] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:22.204] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:00:22.204] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763574851902}
-[00:00:29.176] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763574858823}
-[00:00:38.057] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763574867736}
-[00:00:39.954] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763574869593}
-[00:02:47.002] Server  LOG      ✓ Compiled in 123ms
-[00:03:30.310] Server  LOG      ✓ Compiled in 102ms
-[00:03:40.739] Server  LOG      ✓ Compiled in 84ms
-[00:03:55.077] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:03:56.106] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:03:56.106] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
-[00:03:56.106] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763575065800}
-[00:08:48.817] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=111234567898 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=111234567898","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763575358499}
-[00:16:40.292] Server  LOG      ✓ Compiled in 195ms
-[00:20:07.632] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:20:08.632] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:20:08.632] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/check-status","route":"/check-status"}
-[00:20:08.632] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/check-status color: rgb(120, 120, 120) color: inherit {"dp":"/check-status","o":"http://localhost:3000/check-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576038327}
-[00:20:10.582] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:20:11.047] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:20:11.047] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/success","route":"/success"}
-[00:20:11.047] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=111234567898 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=111234567898","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576040739}
-[00:23:18.463] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:23:18.918] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:23:18.918] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/login","route":"/admin/login"}
-[00:23:18.918] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576228615}
-[00:23:42.035] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576251720}
-[00:23:48.026] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576257712}
-[00:26:41.679] Server  LOG      ✓ Compiled in 99ms
-[00:31:20.728] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./app/admin/payments/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
-[00:31:20.731] Server  LOG      ✓ Compiled in 161ms
-[00:31:22.283] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:31:26.348] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:31:26.348] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payments","route":"/admin/payments"}
-[00:31:26.348] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576715137}
-[00:34:48.583] Server  LOG      ✓ Compiled in 96ms
-[00:34:58.691] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576928378}
-[00:35:00.033] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576929723}
-[00:35:08.462] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576938154}
-[00:35:10.056] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576939752}
-[00:35:13.572] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576943267}
-[00:35:15.498] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576945185}
-[00:35:22.604] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./app/admin/payments/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
-[00:35:22.619] Server  LOG      ✓ Compiled in 54ms
-[00:35:23.596] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:35:26.339] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:35:26.340] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payments","route":"/admin/payments"}
-[00:35:26.340] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763576955514}
-[00:35:27.932] Server  LOG      ✓ Compiled in 77ms
-[00:37:26.627] Server  LOG      ✓ Compiled in 83ms
-[00:37:28.714] Server  LOG      ✓ Compiled in 94ms
-[00:37:29.342] Browser ERROR   ./app/admin/payments/page.tsx:1:2
+[00:00:16.725] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:20.688] Server  LOG      ✓ Ready in 14.9s
+[00:00:22.148] Server  ERROR   AuthApiError: Invalid Refresh Token: Refresh Token Not Found
+    at ignore-listed frames {
+  __isAuthError: true,
+  status: 400,
+  code: 'refresh_token_not_found'
+}
+[00:00:22.151] Server  ERROR   AuthApiError: Invalid Refresh Token: Refresh Token Not Found
+    at ignore-listed frames {
+  __isAuthError: true,
+  status: 400,
+  code: 'refresh_token_not_found'
+}
+[00:00:25.178] Server  LOG      ○ Compiling / ...
+[00:00:32.798] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:35.880] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:35.880] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:35.880] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763641212807}
+[00:00:54.114] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763641231285}
+[00:01:00.360] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763641237530}
+[00:01:44.457] Server  LOG      ✓ Compiled in 94ms
+[00:01:46.050] Server  LOG      ✓ Compiled in 89ms
+[00:01:49.560] Server  LOG      ✓ Compiled in 87ms
+[00:01:53.788] Server  LOG      ✓ Compiled in 90ms
+[00:01:54.950] Server  LOG      ✓ Compiled in 84ms
+[00:02:04.427] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:05.005] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:05.005] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:05.005] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763641302169}
+[00:02:15.839] Server  LOG      ✓ Compiled in 74ms
+[00:02:16.854] Server  LOG      ✓ Compiled in 82ms
+[00:05:21.724] Server  LOG      ✓ Compiled in 84ms
+[00:05:27.330] Server  LOG      ✓ Compiled in 101ms
+[00:05:28.411] Server  LOG      ✓ Compiled in 77ms
+[00:05:32.509] Server  LOG      ✓ Compiled in 78ms
+[00:05:45.059] Server  LOG      ✓ Compiled in 76ms
+[00:05:50.918] Server  LOG      ✓ Compiled in 84ms
+[00:05:54.856] Server  LOG      ✓ Compiled in 68ms
+[00:06:00.874] Server  LOG      ✓ Compiled in 53ms
+[00:06:40.216] Server  LOG      ✓ Compiled in 98ms
+[00:06:40.874] Browser ERROR   ./components/footer.tsx:67:18
 Parsing ecmascript source code failed
-> 1 | C"use client"
-    |  ^^^^^^^^^^^^
-  2 |
-  3 | import { useEffect, useState } from "react"
-  4 | import { Card, CardContent } from "@/components/ui/card"
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <<span className="text-gray-400 text-sm">
+     |                  ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
 
-Expected ';', '}' or <eof>
+Expression expected
 
 Import traces:
   Client Component Browser:
-    ./app/admin/payments/page.tsx [Client Component Browser]
-    ./app/admin/payments/page.tsx [Server Component]
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
 
   Client Component SSR:
-    ./app/admin/payments/page.tsx [Client Component SSR]
-    ./app/admin/payments/page.tsx [Server Component]
-[00:37:30.646] Server  LOG      ✓ Compiled in 138ms
-[00:37:31.334] Browser ERROR   ./app/admin/payments/page.tsx:2:1
-Ecmascript file had an error
-  1 | C
-> 2 | "use client"
-    | ^^^^^^^^^^^^
-  3 |
-  4 | import { useEffect, useState } from "react"
-  5 | import { Card, CardContent } from "@/components/ui/card"
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:06:41.598] Browser ERROR   ./components/footer.tsx:67:19
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <a<span className="text-gray-400 text-sm">
+     |                   ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
 
-The "use client" directive must be placed before other expressions. Move it to the top of the file to resolve this issue.
-[00:37:31.334] Browser ERROR   ./app/admin/payments/page.tsx:4:10
-Ecmascript file had an error
-  2 | "use client"
-  3 |
-> 4 | import { useEffect, useState } from "react"
-    |          ^^^^^^^^^
-  5 | import { Card, CardContent } from "@/components/ui/card"
-  6 | import { Input } from "@/components/ui/input"
-  7 | import { Button } from "@/components/ui/button"
+Expression expected
 
-You're importing a component that needs `useEffect`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
 
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-[00:37:31.334] Browser ERROR   ./app/admin/payments/page.tsx:4:21
-Ecmascript file had an error
-  2 | "use client"
-  3 |
-> 4 | import { useEffect, useState } from "react"
-    |                     ^^^^^^^^
-  5 | import { Card, CardContent } from "@/components/ui/card"
-  6 | import { Input } from "@/components/ui/input"
-  7 | import { Button } from "@/components/ui/button"
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:51.071] Server  LOG      ✓ Compiled in 62ms
+[00:08:51.870] Browser ERROR   ./components/footer.tsx:67:18
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <<span className="text-gray-400 text-sm">
+     |                  ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
 
-You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+Expression expected
 
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-[00:37:32.804] Server  LOG      ✓ Compiled in 89ms
-[00:37:33.909] Server  LOG      ✓ Compiled in 54ms
-[00:37:34.018] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./app/admin/payments/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
-[00:37:34.335] Browser ERROR   uncaughtError: Error: Could not parse module '[project]/app/admin/payments/page.tsx'
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
 
-Expected ';', '}' or <eof>
-[00:37:34.578] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:37:37.333] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:37:37.333] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payments","route":"/admin/payments"}
-[00:37:37.333] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577086112}
-[00:38:57.260] Server  LOG      ✓ Compiled in 183ms
-[00:39:26.360] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577196045}
-[00:39:28.222] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577197907}
-[00:39:41.049] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577210745}
-[00:39:43.811] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577213494}
-[00:39:44.614] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577214308}
-[00:39:50.635] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577220328}
-[00:46:04.445] Server  LOG      ✓ Compiled in 253ms
-[00:46:41.248] Server  LOG      ✓ Compiled in 123ms
-[00:46:46.127] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577635815}
-[00:47:29.571] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577679259}
-[00:47:34.411] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577684098}
-[00:47:36.145] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577685835}
-[00:47:41.166] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577690846}
-[00:47:42.522] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763577692213}
-[00:56:37.950] Server  LOG      ✓ Compiled in 421ms
-[00:57:12.772] Server  LOG      ✓ Compiled in 160ms
-[00:57:19.316] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763578268996}
-[00:57:49.467] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763578299162}
-[00:57:51.684] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763578301381}
-[00:58:25.195] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:58:26.366] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:58:26.366] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
-[00:58:26.366] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763578336048}
-[01:05:23.031] Server  LOG      ✓ Compiled in 106ms
-[01:05:23.329] Browser ERROR   uncaughtError: ReferenceError: screenshotPreview is not defined
-[01:05:38.012] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[01:05:38.039] Server  LOG      ✓ Compiled in 89ms
-[01:05:39.238] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:05:43.339] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:05:43.339] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
-[01:05:43.340] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763578772571}
-[01:07:47.426] Server  LOG      ✓ Compiled in 111ms
-[01:12:41.162] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=987654321876 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=987654321876","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579190837}
-[01:14:48.847] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:14:49.840] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:14:49.840] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
-[01:14:49.840] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579319537}
-[01:14:51.050] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579320748}
-[01:15:47.238] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579376927}
-[01:16:02.154] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579391848}
-[01:17:22.719] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579472415}
-[01:17:28.706] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579478396}
-[01:21:43.977] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:21:45.275] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:21:45.275] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
-[01:21:45.275] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579734965}
-[01:22:19.258] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=876543276543 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=876543276543","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579768927}
-[01:22:24.154] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:22:25.084] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:22:25.084] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payment-screenshots","route":"/admin/payment-screenshots"}
-[01:22:25.085] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579774775}
-[01:23:21.931] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579831544}
-[01:23:57.339] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=098765438765 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=098765438765","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579867003}
-[01:24:00.253] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:24:00.737] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:24:00.738] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payment-screenshots","route":"/admin/payment-screenshots"}
-[01:24:00.738] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763579870433}
-[01:30:04.326] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580233942}
-[01:30:54.846] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=098765409876 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=098765409876","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580284498}
-[01:31:06.706] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:31:07.770] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:31:07.770] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payment-screenshots","route":"/admin/payment-screenshots"}
-[01:31:07.770] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580297468}
-[01:31:24.314] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580314009}
-[01:31:38.948] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580328632}
-[01:32:29.898] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:32:30.798] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:32:30.799] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payment-screenshots","route":"/admin/payment-screenshots"}
-[01:32:30.799] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580380495}
-[01:32:34.256] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580383918}
-[01:32:46.995] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580396688}
-[01:32:52.547] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580402235}
-[01:32:55.726] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763580405422}
-[01:57:39.149] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763581888814}
-[01:57:42.486] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763581892178}
-[01:57:55.113] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763581904804}
-[02:01:12.435] Server  LOG      ✓ Compiled in 183ms
-[02:04:27.546] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success?utr=876543218765 color: rgb(120, 120, 120) color: inherit {"dp":"/success","o":"http://localhost:3000/success?utr=876543218765","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582297201}
-[02:05:56.616] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582386302}
-[02:06:09.012] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582398709}
-[02:06:11.882] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582401578}
-[02:09:09.191] Server  LOG      ✓ Compiled in 189ms
-[02:10:53.879] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[02:10:54.210] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[02:10:54.210] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/update-status","route":"/admin/update-status"}
-[02:10:54.210] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582683899}
-[02:13:42.950] Server  LOG      ✓ Compiled in 154ms
-[02:13:58.862] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[02:13:59.987] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[02:13:59.987] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/update-status","route":"/admin/update-status"}
-[02:13:59.987] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763582869684}
-[02:17:03.288] Server  LOG      ✓ Compiled in 186ms
-[02:18:52.477] Server  LOG      ✓ Compiled in 58ms
-[02:18:54.551] Server  LOG      ✓ Compiled in 65ms
-[02:19:11.689] Server  LOG      ✓ Compiled in 164ms
-[02:19:27.222] Server  LOG      ✓ Compiled in 99ms
-[02:19:29.137] Server  LOG      ✓ Compiled in 177ms
-[02:20:18.517] Server  LOG      ✓ Compiled in 67ms
-[02:20:26.462] Server  LOG      ✓ Compiled in 97ms
-[02:20:28.169] Server  LOG      ✓ Compiled in 90ms
-[02:20:29.242] Server  LOG      ✓ Compiled in 90ms
-[02:22:34.655] Server  LOG      ✓ Compiled in 78ms
-[02:22:35.338] Browser ERROR   uncaughtError: ReferenceError: handleSubmit is not defined
-[02:23:48.599] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[02:23:48.614] Server  LOG      ✓ Compiled in 117ms
-[02:23:49.334] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763583458550}
-[02:23:53.168] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[02:23:53.168] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/update-status","route":"/admin/update-status"}
-[02:23:53.168] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763583462850}
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:52.873] Browser ERROR   ./components/footer.tsx:67:19
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <a<span className="text-gray-400 text-sm">
+     |                   ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:55.878] Browser ERROR   ./components/footer.tsx:67:24
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <a href<span className="text-gray-400 text-sm">
+     |                        ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:57.880] Browser ERROR   ./components/footer.tsx:67:64
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <a href="<span className="text-gray-400 text-sm">
+     |                                                                ^^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:58.867] Browser ERROR   ./components/footer.tsx:67:27
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <a href=""<span className="text-gray-400 text-sm">
+     |                           ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:09:01.873] Browser ERROR   ./components/footer.tsx:67:418
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <a href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D"<span className="text-gray-400 text-sm">
+     |                                                                                                                                                                                                                                                                                                                                                                                                                                  ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:09:21.878] Browser ERROR   ./components/footer.tsx:67:419
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <a href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" <span className="text-gray-400 text-sm">
+     |                                                                                                                                                                                                                                                                                                                                                                                                                                   ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:09:42.867] Browser ERROR   ./components/footer.tsx:67:419
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <a href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" <span className="text-gray-400 text-sm">
+     |                                                                                                                                                                                                                                                                                                                                                                                                                                   ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:10:01.876] Browser ERROR   ./components/footer.tsx:67:419
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <a href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" <span className="text-gray-400 text-sm">
+     |                                                                                                                                                                                                                                                                                                                                                                                                                                   ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:10:22.801] Server  LOG      ✓ Compiled in 84ms
+[00:10:23.882] Browser ERROR   ./components/footer.tsx:67:23
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <span <a href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" className="text-gray-400 text-sm">
+     |                       ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:10:43.877] Browser ERROR   ./components/footer.tsx:67:23
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <span <a href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" className="text-gray-400 text-sm">>
+     |                       ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:10:45.876] Browser ERROR   ./components/footer.tsx:67:23
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <span <a href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" className="text-gray-400 text-sm">
+     |                       ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:10:49.889] Browser ERROR   ./components/footer.tsx:67:23
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <span <a href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" >className="text-gray-400 text-sm">
+     |                       ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:11:45.876] Browser ERROR   ./components/footer.tsx:67:23
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <span <a href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" className="text-gray-400 text-sm">
+     |                       ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:11:47.872] Browser ERROR   ./components/footer.tsx:67:23
+Parsing ecmascript source code failed
+  65 |               <li className="flex items-start gap-3">
+  66 |                 <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+> 67 |                 <span <a href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" className="text-gray-400 text-sm">>
+     |                       ^
+  68 |                   SDM College of Engineering and Technology,Dharwad, Karnataka, India
+  69 |                 </span>
+  70 |               </li>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/footer.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/footer.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:13:25.876] Browser ERROR   Invalid DOM property `%s`. Did you mean `%s`? class className
+[00:13:28.180] Server  LOG      ✓ Compiled in 80ms
+[00:13:35.410] Server  LOG      ✓ Compiled in 91ms
+[00:14:04.430] Server  ERROR   Invalid DOM property `class`. Did you mean `className`?
+[00:14:04.780] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:05.777] Browser ERROR   Invalid DOM property `%s`. Did you mean `%s`? class className
+[00:14:05.944] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:05.944] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:05.944] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763642023119}
+[00:14:30.810] Server  LOG      ✓ Compiled in 101ms
+[00:14:44.040] Server  LOG      ✓ Compiled in 79ms
+[00:14:53.298] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:54.303] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:54.303] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:54.304] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763642071482}
+[00:17:07.362] Server  LOG      ✓ Compiled in 83ms
+[00:17:23.331] Server  LOG      ✓ Compiled in 66ms
+[00:17:41.490] Server  LOG      ✓ Compiled in 92ms
+[00:18:53.950] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763642311068}
+[00:27:05.206] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:06.076] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:27:06.076] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/login","route":"/admin/login"}
+[00:27:06.076] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763642803254}
+[00:31:38.307] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643075471}
+[00:33:57.850] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643215014}
+[00:34:01.290] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643218463}
+[00:34:10.118] Server  LOG      ✓ Compiled in 401ms
+[00:37:19.688] Server  LOG      ✓ Compiled in 179ms
+[00:37:20.802] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:37:27.621] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:37:27.621] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:37:27.621] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643424120}
+[00:37:43.601] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643440774}
+[00:38:01.148] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643458318}
+[00:38:11.501] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643468675}
+[00:38:15.898] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643473070}
+[00:39:32.918] Server  LOG      ✓ Compiled in 99ms
+[00:39:53.823] Server  LOG      ✓ Compiled in 177ms
+[00:40:05.660] Server  LOG      ✓ Compiled in 102ms
+[00:40:05.868] Browser ERROR   ./app/admin/layout.tsx:116:17
+Parsing ecmascript source code failed
+  114 |
+  115 |
+> 116 |           </div>
+      |                 ^
+> 117 |         </aside>
+      | ^^^^^^^^^
+  118 |
+  119 |         {/* MAIN CONTENT (push content right on large screens) */}
+  120 |         <main className="flex-1 overflow-auto md:ml-64">
+
+Expected '</', got 'jsx text (
+        )'
+
+Import traces:
+  Client Component Browser:
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[00:40:15.649] Server  LOG      ✓ Compiled in 99ms
+[00:40:17.133] Server  LOG      ✓ Compiled in 64ms
+[00:40:19.713] Server  LOG      ✓ Compiled in 81ms
+[00:40:30.141] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643607286}
+[00:40:32.856] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643610031}
+[00:41:15.396] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643652556}
+[00:41:43.180] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643680348}
+[00:41:44.983] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643682156}
+[00:44:57.404] Server  LOG      ✓ Compiled in 95ms
+[00:45:06.822] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643883978}
+[00:45:08.612] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643885783}
+[00:45:10.199] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763643887373}
+[00:46:57.338] Server  LOG      ✓ Compiled in 138ms
+[00:47:11.337] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644008496}
+[00:48:01.387] Server  LOG      ✓ Compiled in 129ms
+[00:48:10.343] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:48:11.182] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:48:11.182] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/payments","route":"/admin/payments"}
+[00:48:11.183] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644068359}
+[00:48:17.190] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644074362}
+[00:48:19.172] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644076343}
+[00:50:14.403] Server  LOG      ✓ Compiled in 153ms
+[00:50:40.964] Server  LOG      ✓ Compiled in 57ms
+[00:50:43.571] Server  LOG      ✓ Compiled in 48ms
+[00:50:45.570] Server  LOG      ✓ Compiled in 49ms
+[00:50:47.463] Server  LOG      ✓ Compiled in 86ms
+[00:51:06.291] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644243439}
+[00:51:28.724] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:51:29.842] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:51:29.842] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/login","route":"/admin/login"}
+[00:51:29.842] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644267017}
+[00:52:00.977] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:01.417] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:52:01.417] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/login","route":"/admin/login"}
+[00:52:01.417] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644298591}
+[00:52:32.059] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644329229}
+[00:52:54.557] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644351732}
+[00:53:05.796] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644362965}
+[00:53:10.117] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://localhost:3000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644367289}
+[00:53:14.009] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/update-status color: rgb(120, 120, 120) color: inherit {"dp":"/admin/update-status","o":"http://localhost:3000/admin/update-status","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644371184}
+[00:53:18.160] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/payment-screenshots color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payment-screenshots","o":"http://localhost:3000/admin/payment-screenshots","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644375320}
+[00:53:29.914] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:53:30.860] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:53:30.861] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:53:30.861] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644388028}
+[00:53:34.812] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644391927}
+[00:53:59.351] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:53:59.815] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:53:59.815] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[00:53:59.815] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763644416990}
+[00:56:57.366] Server  LOG      ✓ Compiled in 108ms
+[00:58:34.743] Server  LOG      ✓ Compiled in 117ms
+[01:06:57.380] Server  LOG      ✓ Compiled in 99ms
+[01:07:32.445] Server  LOG      ✓ Compiled in 89ms
+[01:08:06.676] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:08:06.864] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:08:06.864] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:08:06.864] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763645264037}
+[01:10:38.518] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763645415637}
