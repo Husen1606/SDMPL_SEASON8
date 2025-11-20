@@ -1,7 +1,7 @@
 "use client"
 
 import type React from "react"
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { useRouter } from 'next/navigation'
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
@@ -12,10 +12,27 @@ import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
 import { toast } from "sonner"
 
-const AMOUNT = 300
-
 export default function RegisterPage() {
   const router = useRouter()
+
+  const [settings, setSettings] = useState<{ amount: number; upi_id: string; upi_name: string } | null>(null)
+  const [loadingSettings, setLoadingSettings] = useState(true)
+
+  // 🚀 Fetch settings on mount
+  useEffect(() => {
+    async function fetchSettings() {
+      try {
+        const res = await fetch("/api/get-settings")
+        const json = await res.json()
+        if (json.error) throw new Error(json.error)
+        setSettings(json.data)
+      } catch (err: any) {
+        toast.error("Failed to load payment settings")
+      }
+      setLoadingSettings(false)
+    }
+    fetchSettings()
+  }, [])
 
   const [loading, setLoading] = useState(false)
   const [uploadingImage, setUploadingImage] = useState(false)
@@ -27,7 +44,6 @@ export default function RegisterPage() {
   const [confirmUtr, setConfirmUtr] = useState("")
   const [paymentScreenshot, setPaymentScreenshot] = useState<File | null>(null)
   const [screenshotPreview, setScreenshotPreview] = useState<string | null>(null)
-
 
   const [formData, setFormData] = useState({
     name: "",
@@ -49,28 +65,28 @@ export default function RegisterPage() {
     }
   }
 
-  const MAX_PHOTO_SIZE = 1.5 * 1024 * 1024; // 1.5 MB
+  const MAX_PHOTO_SIZE = 1.5 * 1024 * 1024
 
   const handleImageChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
+    const file = e.target.files?.[0]
+    if (!file) return
 
     if (file.size > MAX_PHOTO_SIZE) {
-      toast.error("Image must be less than 1.5 MB");
-      return;
+      toast.error("Image must be less than 1.5 MB")
+      return
     }
 
     if (!file.type.startsWith("image/")) {
-      toast.error("Invalid image file");
-      return;
+      toast.error("Invalid image file")
+      return
     }
 
-    setSelectedFile(file);
-    const reader = new FileReader();
-    reader.onload = (event) => setImagePreview(event.target?.result as string);
-    reader.readAsDataURL(file);
-  };
+    setSelectedFile(file)
 
+    const reader = new FileReader()
+    reader.onload = (event) => setImagePreview(event.target?.result as string)
+    reader.readAsDataURL(file)
+  }
 
   const handleSelectChange = (name: string, value: string) => {
     setFormData((prev) => ({ ...prev, [name]: value }))
@@ -103,18 +119,17 @@ export default function RegisterPage() {
     const confirmClean = confirmUtr.trim()
 
     if (!/^\d{12}$/.test(utrClean)) {
-      toast.error("UTR must be exactly 12 digits (numbers only)")
+      toast.error("UTR must be exactly 12 digits")
       return false
     }
 
     if (utrClean !== confirmClean) {
-      toast.error("UTR and Confirm UTR must match")
+      toast.error("UTR numbers must match")
       return false
     }
 
     return true
   }
-
 
   const uploadImage = async (file: File, usn: string): Promise<string> => {
     const fd = new FormData()
@@ -138,14 +153,12 @@ export default function RegisterPage() {
       let imageUrl = formData.player_image
       let screenshotUrl = null
 
-      // Upload player image (existing logic)
       if (selectedFile) {
         setUploadingImage(true)
         imageUrl = await uploadImage(selectedFile, formData.usn)
         setUploadingImage(false)
       }
 
-      // Upload payment screenshot (NEW LOGIC)
       if (paymentScreenshot) {
         const fd = new FormData()
         fd.append("file", paymentScreenshot)
@@ -156,21 +169,20 @@ export default function RegisterPage() {
           body: fd,
         })
 
-        if (!ssRes.ok) throw new Error("Failed to upload payment screenshot")
+        if (!ssRes.ok) throw new Error("Failed to upload screenshot")
 
         const ssData = await ssRes.json()
         screenshotUrl = ssData.url
       }
 
-      // Save registration
       const res = await fetch("/api/save-registration", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...formData,
           player_image: imageUrl,
-          utr: utr,
-          payment_screenshot: screenshotUrl, // ⬅ NEW
+          utr,
+          payment_screenshot: screenshotUrl,
         }),
       })
 
@@ -186,19 +198,21 @@ export default function RegisterPage() {
     setLoading(false)
   }
 
+  // ⭐ Fetch-based UPI Pay button
   const handleUPIPayment = () => {
-    const amount = AMOUNT;
-    const upiId = "77957123702004@axl";
-    const name = "SDMPL Registration";
-    const txnRef = `SDMPL_${Date.now()}`;
+    if (!settings) {
+      toast.error("UPI settings not loaded")
+      return
+    }
 
-    const url = `upi://pay?pa=${upiId}&pn=${encodeURIComponent(
-      name
-    )}&am=${amount}&cu=INR&tn=${encodeURIComponent("SDMPL Tournament Fee")}&tr=${txnRef}`;
+    const url = `upi://pay?pa=${settings.upi_id}&pn=${encodeURIComponent(
+      settings.upi_name
+    )}&am=${settings.amount}&cu=INR&tn=${encodeURIComponent(
+      "SDMPL Registration Fee"
+    )}&tr=SDMPL_${Date.now()}`
 
-    window.location.href = url;
-  };
-
+    window.location.href = url
+  }
 
   const years = ["1", "2", "3", "4"]
   const departments = ["CSE", "ECE", "ME", "CIVIL", "EEE", "AIML", "ISE"]
@@ -297,15 +311,19 @@ export default function RegisterPage() {
               <div className="bg-gray-100 border p-4 rounded-lg">
                 <div className="flex justify-between text-lg">
                   <span>Registration Fee:</span>
-                  <b>₹{AMOUNT}</b>
+                  <b>
+                    {loadingSettings
+                      ? "Loading..."
+                      : settings
+                      ? `₹${settings.amount}`
+                      : "₹--"}
+                  </b>
                 </div>
               </div>
 
               {/* PAYMENT SCREENSHOT UPLOAD */}
               <div className="space-y-2 border-2 border-dashed border-gray-300 rounded-lg p-4 bg-gray-50">
-                <Label className="text-base font-medium">
-                  Payment Screenshot (Max 1 MB) *
-                </Label>
+                <Label className="text-base font-medium">Payment Screenshot *</Label>
 
                 <Input
                   type="file"
@@ -314,8 +332,8 @@ export default function RegisterPage() {
                     const file = e.target.files?.[0]
                     if (!file) return
 
-                    if (file.size > 1 * 1024 * 1024) {
-                      toast.error("Screenshot must be less than 1 MB")
+                    if (file.size > 1.5 * 1024 * 1024) {
+                      toast.error("Screenshot must be less than 1.5 MB")
                       return
                     }
 
@@ -341,12 +359,16 @@ export default function RegisterPage() {
                 )}
               </div>
 
+              {/* UPI PAYMENT BUTTON */}
               <Button
                 type="button"
                 className="w-full bg-green-600 text-white text-lg py-6"
-                onClick={() => handleUPIPayment()}
+                disabled={loadingSettings || !settings}
+                onClick={handleUPIPayment}
               >
-                Pay ₹300 via UPI
+                {loadingSettings || !settings
+                  ? "Loading payment..."
+                  : `Pay ₹${settings.amount} via UPI`}
               </Button>
 
               {/* PAYMENT DONE BUTTON */}
@@ -365,20 +387,14 @@ export default function RegisterPage() {
                   <Input
                     maxLength={12}
                     value={utr}
-                    onChange={(e) => {
-                      const v = e.target.value.replace(/\D/g, ""); // remove non-digits
-                      setUtr(v);
-                    }}
+                    onChange={(e) => setUtr(e.target.value.replace(/\D/g, ""))}
                   />
 
                   <Label>Confirm UTR Number *</Label>
                   <Input
                     maxLength={12}
                     value={confirmUtr}
-                    onChange={(e) => {
-                      const v = e.target.value.replace(/\D/g, ""); // remove non-digits
-                      setConfirmUtr(v);
-                    }}
+                    onChange={(e) => setConfirmUtr(e.target.value.replace(/\D/g, ""))}
                   />
 
                   <Button
