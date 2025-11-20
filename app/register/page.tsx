@@ -188,7 +188,7 @@ export default function RegisterPage() {
 
   const handleUPIPayment = () => {
     const amount = AMOUNT;
-    const upiId = "63632218320@ibl";
+    const upiId = "77957123702004@axl";
     const name = "SDMPL Registration";
     const txnRef = `SDMPL_${Date.now()}`;
 
