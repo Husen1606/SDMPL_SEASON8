@@ -188,9 +188,9 @@ export default function RegisterPage() {
 
   const handleUPIPayment = () => {
     const amount = AMOUNT;
-    const upiId = "9353718357@ybl"; // <-- your UPI ID here
+    const upiId = "63632218320@ibl";
     const name = "SDMPL Registration";
-    const txnRef = `SDMPL_${Date.now()}`; // unique reference
+    const txnRef = `SDMPL_${Date.now()}`;
 
     const url = `upi://pay?pa=${upiId}&pn=${encodeURIComponent(
       name
