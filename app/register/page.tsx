@@ -1,49 +1,60 @@
-"use client"
+"use client";
 
-import type React from "react"
-import { useState, useEffect } from "react"
-import { useRouter } from 'next/navigation'
-import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { Input } from "@/components/ui/input"
-import { Label } from "@/components/ui/label"
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import Navbar from "@/components/navbar"
-import Footer from "@/components/footer"
-import { toast } from "sonner"
+import type React from "react";
+import { useState, useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import Navbar from "@/components/navbar";
+import Footer from "@/components/footer";
+import { toast } from "sonner";
 
 export default function RegisterPage() {
-  const router = useRouter()
+  const router = useRouter();
 
-  const [settings, setSettings] = useState<{ amount: number; upi_id: string; upi_name: string } | null>(null)
-  const [loadingSettings, setLoadingSettings] = useState(true)
+  const AMOUNT = 300;
 
-  // 🚀 Fetch settings on mount
+  const [upiList, setUpiList] = useState<string[]>([]);
+  const [loadingSettings, setLoadingSettings] = useState(true);
+
+  // Fetch UPI IDs
   useEffect(() => {
-    async function fetchSettings() {
+    async function fetchUPI() {
       try {
-        const res = await fetch("/api/get-settings")
-        const json = await res.json()
-        if (json.error) throw new Error(json.error)
-        setSettings(json.data)
-      } catch (err: any) {
-        toast.error("Failed to load payment settings")
+        const res = await fetch("/api/get-settings");
+        const json = await res.json();
+        if (json.error) throw new Error(json.error);
+
+        setUpiList(json.upi_ids.map((row: any) => row.upi_id));
+      } catch {
+        toast.error("Failed to load UPI IDs");
       }
-      setLoadingSettings(false)
+      setLoadingSettings(false);
     }
-    fetchSettings()
-  }, [])
+    fetchUPI();
+  }, []);
 
-  const [loading, setLoading] = useState(false)
-  const [uploadingImage, setUploadingImage] = useState(false)
-  const [imagePreview, setImagePreview] = useState<string | null>(null)
-  const [selectedFile, setSelectedFile] = useState<File | null>(null)
+  const [loading, setLoading] = useState(false);
+  const [uploadingImage, setUploadingImage] = useState(false);
+  const [imagePreview, setImagePreview] = useState<string | null>(null);
+  const [selectedFile, setSelectedFile] = useState<File | null>(null);
 
-  const [utrSectionVisible, setUtrSectionVisible] = useState(false)
-  const [utr, setUtr] = useState("")
-  const [confirmUtr, setConfirmUtr] = useState("")
-  const [paymentScreenshot, setPaymentScreenshot] = useState<File | null>(null)
-  const [screenshotPreview, setScreenshotPreview] = useState<string | null>(null)
+  const [utrSectionVisible, setUtrSectionVisible] = useState(false);
+  const [utr, setUtr] = useState("");
+  const [confirmUtr, setConfirmUtr] = useState("");
+  const [paymentScreenshot, setPaymentScreenshot] = useState<File | null>(null);
+  const [screenshotPreview, setScreenshotPreview] = useState<string | null>(
+    null
+  );
 
   const [formData, setFormData] = useState({
     name: "",
@@ -54,125 +65,130 @@ export default function RegisterPage() {
     previously_played: "",
     played_for_team: "",
     player_image: "",
-  })
+  });
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const { name, value } = e.target
+    const { name, value } = e.target;
     if (name === "usn") {
-      setFormData((prev) => ({ ...prev, [name]: value.toUpperCase() }))
+      setFormData((prev) => ({ ...prev, [name]: value.toUpperCase() }));
     } else {
-      setFormData((prev) => ({ ...prev, [name]: value }))
+      setFormData((prev) => ({ ...prev, [name]: value }));
     }
-  }
+  };
 
-  const MAX_PHOTO_SIZE = 1.5 * 1024 * 1024
+  const MAX_PHOTO_SIZE = 1.5 * 1024 * 1024;
 
   const handleImageChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0]
-    if (!file) return
+    const file = e.target.files?.[0];
+    if (!file) return;
 
     if (file.size > MAX_PHOTO_SIZE) {
-      toast.error("Image must be less than 1.5 MB")
-      return
+      toast.error("Image must be less than 1.5 MB");
+      return;
     }
 
     if (!file.type.startsWith("image/")) {
-      toast.error("Invalid image file")
-      return
+      toast.error("Invalid image file");
+      return;
     }
 
-    setSelectedFile(file)
+    setSelectedFile(file);
 
-    const reader = new FileReader()
-    reader.onload = (event) => setImagePreview(event.target?.result as string)
-    reader.readAsDataURL(file)
-  }
+    const reader = new FileReader();
+    reader.onload = (event) => setImagePreview(event.target?.result as string);
+    reader.readAsDataURL(file);
+  };
 
   const handleSelectChange = (name: string, value: string) => {
-    setFormData((prev) => ({ ...prev, [name]: value }))
-  }
+    setFormData((prev) => ({ ...prev, [name]: value }));
+  };
 
   const validateForm = () => {
-    if (!formData.name.trim()) return toast.error("Enter your name"), false
-    if (formData.name.trim().length < 2) return toast.error("Name too short"), false
-    if (!/^[a-zA-Z\s]+$/.test(formData.name.trim())) return toast.error("Invalid name"), false
+    if (!formData.name.trim()) return toast.error("Enter your name"), false;
+    if (formData.name.trim().length < 2)
+      return toast.error("Name too short"), false;
+    if (!/^[a-zA-Z\s]+$/.test(formData.name.trim()))
+      return toast.error("Invalid name"), false;
 
-    if (!formData.usn.trim()) return toast.error("Enter USN"), false
+    if (!formData.usn.trim()) return toast.error("Enter USN"), false;
     if (!/^[0-9][A-Z]{2}[0-9]{2}[A-Z]{2}[0-9]{3}$/i.test(formData.usn.trim()))
-      return toast.error("Invalid USN format"), false
+      return toast.error("Invalid USN format"), false;
 
-    if (!/^[6-9]\d{9}$/.test(formData.phone)) return toast.error("Invalid phone"), false
-    if (!formData.year) return toast.error("Select year"), false
-    if (!formData.department) return toast.error("Select department"), false
-    if (!formData.previously_played) return toast.error("Select played before"), false
+    if (!/^[6-9]\d{9}$/.test(formData.phone))
+      return toast.error("Invalid phone"), false;
+    if (!formData.year) return toast.error("Select year"), false;
+    if (!formData.department) return toast.error("Select department"), false;
+    if (!formData.previously_played)
+      return toast.error("Select played before"), false;
+
     if (formData.previously_played === "Yes" && !formData.played_for_team)
-      return toast.error("Select team"), false
+      return toast.error("Select team"), false;
 
     if (!selectedFile && !formData.player_image)
-      return toast.error("Upload image"), false
+      return toast.error("Upload image"), false;
 
-    return true
-  }
+    return true;
+  };
 
   const validateUTR = () => {
-    const utrClean = utr.trim()
-    const confirmClean = confirmUtr.trim()
+    const utrClean = utr.trim();
+    const confirmClean = confirmUtr.trim();
 
     if (!/^\d{12}$/.test(utrClean)) {
-      toast.error("UTR must be exactly 12 digits")
-      return false
+      toast.error("UTR must be exactly 12 digits");
+      return false;
     }
 
     if (utrClean !== confirmClean) {
-      toast.error("UTR numbers must match")
-      return false
+      toast.error("UTR numbers must match");
+      return false;
     }
 
-    return true
-  }
+    return true;
+  };
 
   const uploadImage = async (file: File, usn: string): Promise<string> => {
-    const fd = new FormData()
-    fd.append("file", file)
-    fd.append("usn", usn)
+    const fd = new FormData();
+    fd.append("file", file);
+    fd.append("usn", usn);
 
-    const res = await fetch("/api/upload-image", { method: "POST", body: fd })
-    if (!res.ok) throw new Error("Image upload failed")
+    const res = await fetch("/api/upload-image", { method: "POST", body: fd });
+    if (!res.ok) throw new Error("Image upload failed");
 
-    const data = await res.json()
-    return data.url
-  }
+    const data = await res.json();
+    return data.url;
+  };
 
   const handleSave = async () => {
-    if (!validateForm()) return
-    if (!validateUTR()) return
+    if (!validateForm()) return;
+    if (!validateUTR()) return;
 
-    setLoading(true)
+    setLoading(true);
 
     try {
-      let imageUrl = formData.player_image
-      let screenshotUrl = null
+      let imageUrl = formData.player_image;
+      let screenshotUrl = null;
 
       if (selectedFile) {
-        setUploadingImage(true)
-        imageUrl = await uploadImage(selectedFile, formData.usn)
-        setUploadingImage(false)
+        setUploadingImage(true);
+        imageUrl = await uploadImage(selectedFile, formData.usn);
+        setUploadingImage(false);
       }
 
       if (paymentScreenshot) {
-        const fd = new FormData()
-        fd.append("file", paymentScreenshot)
-        fd.append("usn", formData.usn)
+        const fd = new FormData();
+        fd.append("file", paymentScreenshot);
+        fd.append("usn", formData.usn);
 
         const ssRes = await fetch("/api/upload-screenshot", {
           method: "POST",
           body: fd,
-        })
+        });
 
-        if (!ssRes.ok) throw new Error("Failed to upload screenshot")
+        if (!ssRes.ok) throw new Error("Failed to upload screenshot");
 
-        const ssData = await ssRes.json()
-        screenshotUrl = ssData.url
+        const ssData = await ssRes.json();
+        screenshotUrl = ssData.url;
       }
 
       const res = await fetch("/api/save-registration", {
@@ -184,40 +200,29 @@ export default function RegisterPage() {
           utr,
           payment_screenshot: screenshotUrl,
         }),
-      })
+      });
 
-      if (!res.ok) throw new Error("Failed to save registration")
+      if (!res.ok) throw new Error("Failed to save registration");
 
-      toast.success("Registration successful!")
-      router.push(`/success?utr=${utr}`)
-
+      toast.success("Registration successful!");
+      router.push(`/success?utr=${utr}`);
     } catch (err: any) {
-      toast.error(err.message || "Error while saving")
+      toast.error(err.message || "Error while saving");
     }
 
-    setLoading(false)
-  }
+    setLoading(false);
+  };
 
-  // ⭐ Fetch-based UPI Pay button
-  const handleUPIPayment = () => {
-    if (!settings) {
-      toast.error("UPI settings not loaded")
-      return
-    }
-
-    const url = `upi://pay?pa=${settings.upi_id}&pn=${encodeURIComponent(
-      settings.upi_name
-    )}&am=${settings.amount}&cu=INR&tn=${encodeURIComponent(
-      "SDMPL Registration Fee"
-    )}&tr=SDMPL_${Date.now()}`
-
-    window.location.href = url
-  }
-
-  const years = ["1", "2", "3", "4"]
-  const departments = ["CSE", "ECE", "ME", "CIVIL", "EEE", "AIML", "ISE"]
-  const playedBefore = ["Yes", "No"]
-  const teams = ["SDM Titans", "Hubli Warriors", "Dharwad Strikers", "Belagavi Royals", "SDM Panthers"]
+  const years = ["1", "2", "3", "4"];
+  const departments = ["CSE", "ECE", "ME", "CIVIL", "EEE", "AIML", "ISE"];
+  const playedBefore = ["Yes", "No"];
+  const teams = [
+    "SDM Titans",
+    "Hubli Warriors",
+    "Dharwad Strikers",
+    "Belagavi Royals",
+    "SDM Panthers",
+  ];
 
   return (
     <div className="min-h-screen bg-white">
@@ -233,13 +238,20 @@ export default function RegisterPage() {
 
           <CardContent className="pt-8">
             <form className="space-y-6">
-
               {/* IMAGE UPLOAD */}
               <div className="space-y-2 border-2 border-dashed border-gray-300 rounded-lg p-4 bg-gray-50">
                 <Label className="text-base font-medium">Player Image *</Label>
-                <Input type="file" accept="image/*" onChange={handleImageChange} required />
+                <Input
+                  type="file"
+                  accept="image/*"
+                  onChange={handleImageChange}
+                  required
+                />
                 {imagePreview && (
-                  <img src={imagePreview} className="w-full max-w-xs mt-3 rounded-lg border" />
+                  <img
+                    src={imagePreview}
+                    className="w-full max-w-xs mt-3 rounded-lg border"
+                  />
                 )}
               </div>
 
@@ -259,14 +271,28 @@ export default function RegisterPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <Label>Phone *</Label>
-                  <Input name="phone" maxLength={10} value={formData.phone} onChange={handleInputChange} />
+                  <Input
+                    name="phone"
+                    maxLength={10}
+                    value={formData.phone}
+                    onChange={handleInputChange}
+                  />
                 </div>
                 <div>
                   <Label>Year *</Label>
-                  <Select value={formData.year} onValueChange={(v) => handleSelectChange("year", v)}>
-                    <SelectTrigger><SelectValue placeholder="Select year" /></SelectTrigger>
+                  <Select
+                    value={formData.year}
+                    onValueChange={(v) => handleSelectChange("year", v)}
+                  >
+                    <SelectTrigger>
+                      <SelectValue placeholder="Select year" />
+                    </SelectTrigger>
                     <SelectContent>
-                      {years.map((y) => (<SelectItem key={y} value={y}>{y}</SelectItem>))}
+                      {years.map((y) => (
+                        <SelectItem key={y} value={y}>
+                          {y}
+                        </SelectItem>
+                      ))}
                     </SelectContent>
                   </Select>
                 </div>
@@ -276,20 +302,40 @@ export default function RegisterPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <Label>Department *</Label>
-                  <Select value={formData.department} onValueChange={(v) => handleSelectChange("department", v)}>
-                    <SelectTrigger><SelectValue placeholder="Select department" /></SelectTrigger>
+                  <Select
+                    value={formData.department}
+                    onValueChange={(v) => handleSelectChange("department", v)}
+                  >
+                    <SelectTrigger>
+                      <SelectValue placeholder="Select department" />
+                    </SelectTrigger>
                     <SelectContent>
-                      {departments.map((d) => (<SelectItem key={d} value={d}>{d}</SelectItem>))}
+                      {departments.map((d) => (
+                        <SelectItem key={d} value={d}>
+                          {d}
+                        </SelectItem>
+                      ))}
                     </SelectContent>
                   </Select>
                 </div>
 
                 <div>
                   <Label>Previously Played *</Label>
-                  <Select value={formData.previously_played} onValueChange={(v) => handleSelectChange("previously_played", v)}>
-                    <SelectTrigger><SelectValue placeholder="Select option" /></SelectTrigger>
+                  <Select
+                    value={formData.previously_played}
+                    onValueChange={(v) =>
+                      handleSelectChange("previously_played", v)
+                    }
+                  >
+                    <SelectTrigger>
+                      <SelectValue placeholder="Select option" />
+                    </SelectTrigger>
                     <SelectContent>
-                      {playedBefore.map((p) => (<SelectItem key={p} value={p}>{p}</SelectItem>))}
+                      {playedBefore.map((p) => (
+                        <SelectItem key={p} value={p}>
+                          {p}
+                        </SelectItem>
+                      ))}
                     </SelectContent>
                   </Select>
                 </div>
@@ -298,10 +344,21 @@ export default function RegisterPage() {
               {formData.previously_played === "Yes" && (
                 <div className="space-y-2 bg-gray-50 border-l-4 border-black p-4 rounded">
                   <Label>Played for Team *</Label>
-                  <Select value={formData.played_for_team} onValueChange={(v) => handleSelectChange("played_for_team", v)}>
-                    <SelectTrigger><SelectValue placeholder="Select team" /></SelectTrigger>
+                  <Select
+                    value={formData.played_for_team}
+                    onValueChange={(v) =>
+                      handleSelectChange("played_for_team", v)
+                    }
+                  >
+                    <SelectTrigger>
+                      <SelectValue placeholder="Select team" />
+                    </SelectTrigger>
                     <SelectContent>
-                      {teams.map((t) => (<SelectItem key={t} value={t}>{t}</SelectItem>))}
+                      {teams.map((t) => (
+                        <SelectItem key={t} value={t}>
+                          {t}
+                        </SelectItem>
+                      ))}
                     </SelectContent>
                   </Select>
                 </div>
@@ -311,65 +368,59 @@ export default function RegisterPage() {
               <div className="bg-gray-100 border p-4 rounded-lg">
                 <div className="flex justify-between text-lg">
                   <span>Registration Fee:</span>
-                  <b>
-                    {loadingSettings
-                      ? "Loading..."
-                      : settings
-                      ? `₹${settings.amount}`
-                      : "₹--"}
-                  </b>
+                  <b>₹{AMOUNT}</b>
                 </div>
               </div>
 
-              {/* PAYMENT SCREENSHOT UPLOAD */}
-              <div className="space-y-2 border-2 border-dashed border-gray-300 rounded-lg p-4 bg-gray-50">
-                <Label className="text-base font-medium">Payment Screenshot *</Label>
+              {/* SHOW UPI IDs */}
+              <div className="space-y-4 border p-4 rounded-lg bg-gray-50">
+                <Label className="text-lg font-medium">
+                  Pay to any of these UPI IDs
+                </Label>
 
-                <Input
-                  type="file"
-                  accept="image/*"
-                  onChange={(e) => {
-                    const file = e.target.files?.[0]
-                    if (!file) return
-
-                    if (file.size > 1.5 * 1024 * 1024) {
-                      toast.error("Screenshot must be less than 1.5 MB")
-                      return
-                    }
-
-                    if (!file.type.startsWith("image/")) {
-                      toast.error("Invalid screenshot file")
-                      return
-                    }
-
-                    setPaymentScreenshot(file)
-
-                    const reader = new FileReader()
-                    reader.onload = (ev) => setScreenshotPreview(ev.target?.result as string)
-                    reader.readAsDataURL(file)
-                  }}
-                  required={utrSectionVisible}
-                />
-
-                {screenshotPreview && (
-                  <img
-                    src={screenshotPreview}
-                    className="w-full max-w-xs mt-3 rounded-lg border object-cover"
-                  />
+                {upiList.length === 0 ? (
+                  <p className="text-sm text-gray-600">Loading UPI IDs...</p>
+                ) : (
+                  <div className="space-y-2">
+                    {upiList.map((upi, index) => (
+                      <div
+                        key={index}
+                        className="flex items-center justify-between p-3 bg-white border rounded-lg"
+                      >
+                        <span className="font-medium">{upi}</span>
+                        <button
+                          type="button"
+                          className="px-3 py-1 bg-black text-white text-sm rounded"
+                          onClick={() => {
+                            navigator.clipboard.writeText(upi);
+                            toast.success("UPI ID Copied!");
+                          }}
+                        >
+                          Copy
+                        </button>
+                      </div>
+                    ))}
+                  </div>
                 )}
-              </div>
 
-              {/* UPI PAYMENT BUTTON */}
-              <Button
-                type="button"
-                className="w-full bg-green-600 text-white text-lg py-6"
-                disabled={loadingSettings || !settings}
-                onClick={handleUPIPayment}
-              >
-                {loadingSettings || !settings
-                  ? "Loading payment..."
-                  : `Pay ₹${settings.amount} via UPI`}
-              </Button>
+                <div className="flex items-center justify-between p-3 bg-white border rounded-lg">
+                  <span className="font-medium">Amount: ₹{AMOUNT}</span>
+                  <button
+                    type="button"
+                    className="px-3 py-1 bg-black text-white text-sm rounded"
+                    onClick={() => {
+                      navigator.clipboard.writeText(AMOUNT.toString());
+                      toast.success("Amount Copied!");
+                    }}
+                  >
+                    Copy
+                  </button>
+                </div>
+
+                <p className="text-sm text-gray-600">
+                  After paying, click Payment Done and upload screenshot.
+                </p>
+              </div>
 
               {/* PAYMENT DONE BUTTON */}
               <Button
@@ -380,22 +431,68 @@ export default function RegisterPage() {
                 Payment Done
               </Button>
 
-              {/* SHOW UTR FIELDS */}
+              {/* UTR & SCREENSHOT SECTION */}
               {utrSectionVisible && (
                 <div className="space-y-4 p-4 border rounded-lg bg-gray-50">
-                  <Label>UTR Number *</Label>
-                  <Input
-                    maxLength={12}
-                    value={utr}
-                    onChange={(e) => setUtr(e.target.value.replace(/\D/g, ""))}
-                  />
 
-                  <Label>Confirm UTR Number *</Label>
-                  <Input
-                    maxLength={12}
-                    value={confirmUtr}
-                    onChange={(e) => setConfirmUtr(e.target.value.replace(/\D/g, ""))}
-                  />
+                  {/* Screenshot */}
+                  <div>
+                    <Label>Upload Payment Screenshot *</Label>
+                    <Input
+                      type="file"
+                      accept="image/*"
+                      onChange={(e) => {
+                        const file = e.target.files?.[0];
+                        if (!file) return;
+
+                        if (file.size > 1.5 * 1024 * 1024) {
+                          toast.error("Screenshot must be less than 1.5 MB");
+                          return;
+                        }
+
+                        if (!file.type.startsWith("image/")) {
+                          toast.error("Invalid screenshot file");
+                          return;
+                        }
+
+                        setPaymentScreenshot(file);
+
+                        const reader = new FileReader();
+                        reader.onload = (ev) =>
+                          setScreenshotPreview(ev.target?.result as string);
+                        reader.readAsDataURL(file);
+                      }}
+                    />
+                    {screenshotPreview && (
+                      <img
+                        src={screenshotPreview}
+                        className="w-full max-w-xs mt-3 rounded-lg border object-cover"
+                      />
+                    )}
+                  </div>
+
+                  {/* UTR */}
+                  <div>
+                    <Label>UTR Number *</Label>
+                    <Input
+                      maxLength={12}
+                      value={utr}
+                      onChange={(e) =>
+                        setUtr(e.target.value.replace(/\D/g, ""))
+                      }
+                    />
+                  </div>
+
+                  <div>
+                    <Label>Confirm UTR Number *</Label>
+                    <Input
+                      maxLength={12}
+                      value={confirmUtr}
+                      onChange={(e) =>
+                        setConfirmUtr(e.target.value.replace(/\D/g, ""))
+                      }
+                    />
+                  </div>
 
                   <Button
                     type="button"
@@ -407,7 +504,6 @@ export default function RegisterPage() {
                   </Button>
                 </div>
               )}
-
             </form>
           </CardContent>
         </Card>
@@ -415,5 +511,5 @@ export default function RegisterPage() {
 
       <Footer />
     </div>
-  )
+  );
 }

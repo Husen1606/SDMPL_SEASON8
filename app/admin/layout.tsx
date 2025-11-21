@@ -110,6 +110,16 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
               Payment Screenshots
             </Link>
 
+            <Link
+              href="/admin/manage-upi"
+              onClick={handleSidebarLinkClick}
+              className="flex items-center gap-3 px-4 py-3 hover:bg-gray-200 rounded-lg"
+            >
+              <CreditCard size={20} />
+              Manage UPI IDs
+            </Link>
+
+
           </div>
 
         </aside>
