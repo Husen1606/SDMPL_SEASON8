@@ -48,59 +48,59 @@ export default function Footer() {
 
           {/* Contact Info */}
           <div>
-            <h3 className="text-white font-semibold mb-4 text-lg">Contact Us</h3>
-            <ul className="space-y-3">
-              <li className="flex items-start gap-3">
-                <Mail className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
-                <a href="mailto:info@sdmpl.com" className="text-gray-400 hover:text-white transition-colors text-sm">
-                  info@sdmpl.com
-                </a>
-              </li>
-              <li className="flex items-start gap-3">
-                <Phone className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
-                <a href="tel:+919876543210" className="text-gray-400 hover:text-white transition-colors text-sm">
-                  +91 98765 43210
-                </a>
-              </li>
-              <li className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
-                <span >
+            <h3 className="text-white font-semibold mb-4 text-lg">Organizers</h3>
+
+            <ul className="space-y-4 text-gray-300">
+
+              {/* Sammed */}
+              <li className="flex items-center gap-3">
+                <span className="font-medium text-white">Sammed Shiraguppi</span>
+                <div className="flex items-center gap-2">
+                  <Phone className="w-4 h-4 text-gray-400" />
                   <a
-                    href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/@15.4277048,75.0134328,834m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x3bb8d3af944f9535:0x649f38a9917af82c!2sCricket+Practice+Nets+SDMCET!8m2!3d15.4269252!4d75.0143407!16s%2Fg%2F11sslkh2l4!3m5!1s0x3bb8d25f823cffb7:0x2342fc9172131ef9!8m2!3d15.4277021!4d75.014804!16s%2Fg%2F11h0v9xt4?entry=ttu"
+                    href="tel:+919876543210"
                     className="text-gray-400 hover:text-white transition-colors text-sm"
                   >
-                    SDM College of Engineering and Technology, Dharwad, Karnataka, India
+                    +91 9980177959
                   </a>
-                </span>
-
+                </div>
               </li>
+
+              {/* Tarun */}
+              <li className="flex items-center gap-3">
+                <span className="font-medium text-white">Tarun Doddamani</span>
+                <div className="flex items-center gap-2">
+                  <Phone className="w-4 h-4 text-gray-400" />
+                  <a
+                    href="tel:+919876543210"
+                    className="text-gray-400 hover:text-white transition-colors text-sm"
+                  >
+                    +91 9686108430
+                  </a>
+                </div>
+              </li>
+
+              {/* Location */}
+              <li className="flex items-start gap-3">
+                <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+                <a
+                  href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/"
+                  className="text-gray-400 hover:text-white transition-colors text-sm leading-relaxed"
+                >
+                  SDM College of Engineering and Technology, Dharwad, Karnataka, India
+                </a>
+              </li>
+
             </ul>
           </div>
+
 
           {/* Social Media */}
           <div>
             <h3 className="text-white font-semibold mb-4 text-lg">Follow Us</h3>
             <div className="flex gap-4">
               <a
-                href="https://facebook.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-10 h-10 bg-gray-900 rounded-lg flex items-center justify-center hover:bg-gray-800 transition-colors"
-                aria-label="Facebook"
-              >
-                <Facebook className="w-5 h-5" />
-              </a>
-              <a
-                href="https://twitter.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-10 h-10 bg-gray-900 rounded-lg flex items-center justify-center hover:bg-gray-800 transition-colors"
-                aria-label="Twitter"
-              >
-                <Twitter className="w-5 h-5" />
-              </a>
-              <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/sdmpl_official_/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-900 rounded-lg flex items-center justify-center hover:bg-gray-800 transition-colors"

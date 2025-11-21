@@ -52,7 +52,7 @@ export default function SuccessPage() {
               <p className="text-gray-700">
                 Your payment will be verified shortly. 
                 <br />
-                Please allow up to <b>12 hours</b> for the verification process.
+                Kindly allow a <b>few hours</b> for the verification process to be completed.
               </p>
               <p className="text-gray-700">
                 You can check the status at any time using your <b>UTR Number</b>.

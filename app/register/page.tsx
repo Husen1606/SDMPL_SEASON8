@@ -21,7 +21,7 @@ import { toast } from "sonner";
 export default function RegisterPage() {
   const router = useRouter();
 
-  const AMOUNT = 300;
+  const AMOUNT = 100;
 
   const [upiList, setUpiList] = useState<string[]>([]);
   const [loadingSettings, setLoadingSettings] = useState(true);
@@ -65,6 +65,9 @@ export default function RegisterPage() {
     previously_played: "",
     played_for_team: "",
     player_image: "",
+    player_role: "",
+    batting_style: "",
+    bowling_style: "",
   });
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -105,21 +108,19 @@ export default function RegisterPage() {
 
   const validateForm = () => {
     if (!formData.name.trim()) return toast.error("Enter your name"), false;
-    if (formData.name.trim().length < 2)
-      return toast.error("Name too short"), false;
-    if (!/^[a-zA-Z\s]+$/.test(formData.name.trim()))
-      return toast.error("Invalid name"), false;
+    if (formData.name.trim().length < 2) return toast.error("Name too short"), false;
+    if (!/^[a-zA-Z\s]+$/.test(formData.name.trim())) return toast.error("Invalid name"), false;
 
     if (!formData.usn.trim()) return toast.error("Enter USN"), false;
     if (!/^[0-9][A-Z]{2}[0-9]{2}[A-Z]{2}[0-9]{3}$/i.test(formData.usn.trim()))
       return toast.error("Invalid USN format"), false;
 
-    if (!/^[6-9]\d{9}$/.test(formData.phone))
-      return toast.error("Invalid phone"), false;
+    if (!/^[6-9]\d{9}$/.test(formData.phone)) return toast.error("Invalid phone"), false;
+
     if (!formData.year) return toast.error("Select year"), false;
     if (!formData.department) return toast.error("Select department"), false;
-    if (!formData.previously_played)
-      return toast.error("Select played before"), false;
+
+    if (!formData.previously_played) return toast.error("Select played before"), false;
 
     if (formData.previously_played === "Yes" && !formData.played_for_team)
       return toast.error("Select team"), false;
@@ -127,8 +128,24 @@ export default function RegisterPage() {
     if (!selectedFile && !formData.player_image)
       return toast.error("Upload image"), false;
 
+    if (!formData.player_role) return toast.error("Select player role"), false;
+
+    if (
+      (formData.player_role === "Batsman" || formData.player_role === "All Rounder") &&
+      !formData.batting_style
+    ) return toast.error("Select batting style"), false;
+
+    if (
+      (formData.player_role === "Bowler" || formData.player_role === "All Rounder") &&
+      !formData.bowling_style
+    ) return toast.error("Select bowling style"), false;
+
+    // 🔥 FIX: Payment screenshot required
+    if (!paymentScreenshot) return toast.error("Upload payment screenshot"), false;
+
     return true;
   };
+
 
   const validateUTR = () => {
     const utrClean = utr.trim();
@@ -144,6 +161,9 @@ export default function RegisterPage() {
       return false;
     }
 
+    if (!paymentScreenshot)
+      return toast.error("Upload payment screenshot"), false;
+
     return true;
   };
 
@@ -158,6 +178,11 @@ export default function RegisterPage() {
     const data = await res.json();
     return data.url;
   };
+
+  const qrImages = [
+    "/SDMPL PayScan1.jpg",
+    "/SDMPL PayScan.jpg",
+  ];
 
   const handleSave = async () => {
     if (!validateForm()) return;
@@ -214,15 +239,17 @@ export default function RegisterPage() {
   };
 
   const years = ["1", "2", "3", "4"];
-  const departments = ["CSE", "ECE", "ME", "CIVIL", "EEE", "AIML", "ISE"];
+  const departments = ["CSE", "ECE", "ME", "CIVIL", "EEE", "AIML", "ISE", "CHEM"];
   const playedBefore = ["Yes", "No"];
   const teams = [
     "SDM Titans",
-    "Hubli Warriors",
-    "Dharwad Strikers",
-    "Belagavi Royals",
+    "RCD",
+    "SDM Mavericks",
+    "SKR",
     "SDM Panthers",
   ];
+  const batStyles = ["Right Handed", "Left Handed"];
+  const bowlStyles = ["Right Arm", "Left Arm"];
 
   return (
     <div className="min-h-screen bg-white">
@@ -259,11 +286,20 @@ export default function RegisterPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="space-y-2">
                   <Label>Full Name *</Label>
-                  <Input name="name" value={formData.name} onChange={handleInputChange} />
+                  <Input
+                    name="name"
+                    value={formData.name}
+                    onChange={handleInputChange}
+                  />
                 </div>
                 <div className="space-y-2">
                   <Label>USN *</Label>
-                  <Input name="usn" maxLength={10} value={formData.usn} onChange={handleInputChange} />
+                  <Input
+                    name="usn"
+                    maxLength={10}
+                    value={formData.usn}
+                    onChange={handleInputChange}
+                  />
                 </div>
               </div>
 
@@ -364,6 +400,74 @@ export default function RegisterPage() {
                 </div>
               )}
 
+              {/* PLAYER ROLE */}
+              <div>
+                <Label>Player Role *</Label>
+                <Select
+                  value={formData.player_role}
+                  onValueChange={(v) => handleSelectChange("player_role", v)}
+                >
+                  <SelectTrigger>
+                    <SelectValue placeholder="Select role" />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="Batsman">Batsman</SelectItem>
+                    <SelectItem value="Bowler">Bowler</SelectItem>
+                    <SelectItem value="All Rounder">All Rounder</SelectItem>
+                  </SelectContent>
+                </Select>
+              </div>
+
+              {/* BATTING STYLE */}
+              {(formData.player_role === "Batsman" ||
+                formData.player_role === "All Rounder") && (
+                  <div>
+                    <Label>Batting Style *</Label>
+                    <Select
+                      value={formData.batting_style}
+                      onValueChange={(v) =>
+                        handleSelectChange("batting_style", v)
+                      }
+                    >
+                      <SelectTrigger>
+                        <SelectValue placeholder="Select batting style" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {batStyles.map((b) => (
+                          <SelectItem key={b} value={b}>
+                            {b}
+                          </SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </div>
+                )}
+
+              {/* BOWLING STYLE */}
+              {(formData.player_role === "Bowler" ||
+                formData.player_role === "All Rounder") && (
+                  <div>
+                    <Label>Bowling Style *</Label>
+                    <Select
+                      value={formData.bowling_style}
+                      onValueChange={(v) =>
+                        handleSelectChange("bowling_style", v)
+                      }
+                    >
+                      <SelectTrigger>
+                        <SelectValue placeholder="Select bowling style" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {bowlStyles.map((b) => (
+                          <SelectItem key={b} value={b}>
+                            {b}
+                          </SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </div>
+                )}
+
               {/* FEE */}
               <div className="bg-gray-100 border p-4 rounded-lg">
                 <div className="flex justify-between text-lg">
@@ -381,25 +485,40 @@ export default function RegisterPage() {
                 {upiList.length === 0 ? (
                   <p className="text-sm text-gray-600">Loading UPI IDs...</p>
                 ) : (
-                  <div className="space-y-2">
+                  <div className="space-y-4">
+
                     {upiList.map((upi, index) => (
                       <div
                         key={index}
-                        className="flex items-center justify-between p-3 bg-white border rounded-lg"
+                        className="p-4 bg-white border rounded-lg space-y-3"
                       >
-                        <span className="font-medium">{upi}</span>
-                        <button
-                          type="button"
-                          className="px-3 py-1 bg-black text-white text-sm rounded"
-                          onClick={() => {
-                            navigator.clipboard.writeText(upi);
-                            toast.success("UPI ID Copied!");
-                          }}
-                        >
-                          Copy
-                        </button>
+                        {/* UPI + Copy Button */}
+                        <div className="flex items-center justify-between">
+                          <span className="font-medium">{upi}</span>
+                          <button
+                            type="button"
+                            className="px-3 py-1 bg-black text-white text-sm rounded"
+                            onClick={() => {
+                              navigator.clipboard.writeText(upi);
+                              toast.success("UPI ID Copied!");
+                            }}
+                          >
+                            Copy
+                          </button>
+                        </div>
+
+                        {/* QR CODE BOUND TO UPI */}
+                        <div className="flex flex-col items-center mt-2">
+                          <p className="text-sm font-medium mb-1">Scan & Pay</p>
+                          <img
+                            src={qrImages[index]}
+                            alt={`QR for ${upi}`}
+                            className="w-48 h-48 border rounded-lg shadow object-cover"
+                          />
+                        </div>
                       </div>
                     ))}
+
                   </div>
                 )}
 
@@ -434,7 +553,6 @@ export default function RegisterPage() {
               {/* UTR & SCREENSHOT SECTION */}
               {utrSectionVisible && (
                 <div className="space-y-4 p-4 border rounded-lg bg-gray-50">
-
                   {/* Screenshot */}
                   <div>
                     <Label>Upload Payment Screenshot *</Label>

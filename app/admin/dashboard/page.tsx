@@ -43,7 +43,7 @@ export default function AdminDashboard() {
         if (todayError) throw todayError
 
         const totalRegistrations = allRegistrations?.length || 0
-        const totalRevenue = (allRegistrations?.length || 0) * 300
+        const totalRevenue = (allRegistrations?.length || 0) * 100
         const todayCount = todayRegistrations?.length || 0
 
         setStats({

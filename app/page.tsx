@@ -28,12 +28,12 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 text-gray-700 pt-4">
             <div className="flex items-center gap-2">
               <Calendar className="w-5 h-5 text-black" />
-              <span className="text-lg font-medium">Dec 15 - Dec 20, 2025</span>
+              <span className="text-lg font-medium">Dec 12 - Dec 17, 2025</span>
             </div>
             <div className="hidden sm:block w-px h-6 bg-gray-300"></div>
             <div className="flex items-center gap-2">
               <Trophy className="w-5 h-5 text-black" />
-              <span className="text-lg font-medium">Premium Venue, City</span>
+              <span className="text-lg font-medium">Rathnavarma Hegde Stadium, SDMCET Dharwad</span>
             </div>
           </div>
 
@@ -56,30 +56,8 @@ export default function HomePage() {
               <CardTitle>Entry Fee</CardTitle>
             </CardHeader>
             <CardContent>
-              <p className="text-3xl font-bold text-black">₹300</p>
+              <p className="text-3xl font-bold text-black">₹100</p>
               <p className="text-gray-600 mt-2">Per Team Registration</p>
-            </CardContent>
-          </Card>
-
-          <Card className="border border-gray-300 shadow-none hover:shadow-md transition-shadow">
-            <CardHeader>
-              <Users className="w-8 h-8 text-black mb-2" />
-              <CardTitle>Team Size</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p className="text-3xl font-bold text-black">11 Players</p>
-              <p className="text-gray-600 mt-2">Per Team on Ground</p>
-            </CardContent>
-          </Card>
-
-          <Card className="border border-gray-300 shadow-none hover:shadow-md transition-shadow">
-            <CardHeader>
-              <Trophy className="w-8 h-8 text-black mb-2" />
-              <CardTitle>Prize Pool</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p className="text-3xl font-bold text-black">₹50K</p>
-              <p className="text-gray-600 mt-2">Total Prize Distribution</p>
             </CardContent>
           </Card>
         </div>
@@ -95,7 +73,11 @@ export default function HomePage() {
             <ul className="space-y-4 text-gray-700">
               <li className="flex items-start gap-3">
                 <span className="text-black font-bold mt-1">•</span>
-                <span>All matches are limited overs format (20 overs per side)</span>
+                <span>Registration will close once the 120 spots are filled.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-black font-bold mt-1">•</span>
+                <span>All matches are limited overs format (10 overs per side)</span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-black font-bold mt-1">•</span>
@@ -103,7 +85,7 @@ export default function HomePage() {
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-black font-bold mt-1">•</span>
-                <span>Valid ID proof is mandatory for all players</span>
+                <span>A photo upload is mandatory for all participants.</span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-black font-bold mt-1">•</span>
@@ -111,7 +93,7 @@ export default function HomePage() {
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-black font-bold mt-1">•</span>
-                <span>Registration closes 5 days before the tournament begins</span>
+                <span>Please note that verification usually takes a few hours. You can check your registration status by clicking on the "Check Status" option in the ☰ hamburger menu.</span>
               </li>
             </ul>
           </CardContent>

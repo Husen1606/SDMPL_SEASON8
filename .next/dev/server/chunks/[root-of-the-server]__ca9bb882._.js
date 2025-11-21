@@ -88,23 +88,29 @@ async function POST(request) {
                 status: 400
             });
         }
-        const { name, usn, phone, year, department, previously_played, played_for_team, player_image, utr, payment_screenshot// ✅ ADDED
-         } = requestBody;
-        // Required fields check
-        const missingFields = [];
-        if (!name) missingFields.push("name");
-        if (!usn) missingFields.push("usn");
-        if (!phone) missingFields.push("phone");
-        if (!year) missingFields.push("year");
-        if (!department) missingFields.push("department");
-        if (!previously_played) missingFields.push("previously_played");
-        if (!player_image) missingFields.push("player_image");
-        if (!utr) missingFields.push("utr");
-        if (!payment_screenshot) missingFields.push("payment_screenshot"); // ✅ ADDED
-        if (missingFields.length > 0) {
+        const { name, usn, phone, year, department, previously_played, played_for_team, player_image, utr, payment_screenshot, player_role, batting_style, bowling_style } = requestBody;
+        // Required fields
+        const missing = [];
+        if (!name) missing.push("name");
+        if (!usn) missing.push("usn");
+        if (!phone) missing.push("phone");
+        if (!year) missing.push("year");
+        if (!department) missing.push("department");
+        if (!previously_played) missing.push("previously_played");
+        if (!player_image) missing.push("player_image");
+        if (!utr) missing.push("utr");
+        if (!payment_screenshot) missing.push("payment_screenshot");
+        if (!player_role) missing.push("player_role");
+        if (player_role === "Batsman" || player_role === "All Rounder") {
+            if (!batting_style) missing.push("batting_style");
+        }
+        if (player_role === "Bowler" || player_role === "All Rounder") {
+            if (!bowling_style) missing.push("bowling_style");
+        }
+        if (missing.length > 0) {
             return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
                 error: "Missing required fields",
-                missingFields
+                missing
             }, {
                 status: 400
             });
@@ -121,7 +127,10 @@ async function POST(request) {
                 played_for_team: previously_played === "Yes" ? played_for_team : null,
                 player_image,
                 utr,
-                payment_screenshot
+                payment_screenshot,
+                player_role,
+                batting_style: player_role === "Batsman" || player_role === "All Rounder" ? batting_style : null,
+                bowling_style: player_role === "Bowler" || player_role === "All Rounder" ? bowling_style : null
             }
         ]).select();
         if (error) {
