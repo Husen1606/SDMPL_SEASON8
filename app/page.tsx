@@ -9,98 +9,135 @@ import { Zap, Trophy, Users, Calendar } from "lucide-react"
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-white text-black">
-      <Navbar />
+    <div
+      className="min-h-screen text-black relative"
+      style={{
+        backgroundImage: "url('/background.png')",
+        backgroundSize: "contain",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
+        backgroundAttachment: "fixed", // <-- keeps image fixed at center
+        backgroundColor: "#ffffff",
+      }}
+    >
+      <div className="absolute inset-0 bg-white/60"></div>
+      <div className="relative z-10">
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32">
-        <div className="text-center space-y-8">
-          <div className="space-y-4">
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black text-black leading-tight">
-              SDMPL Cricket
-              <br />
-              Tournament 2025
+        <Navbar />
+
+        {/* HERO SECTION */}
+        <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16 text-center">
+          <div className="space-y-6">
+            <h1 className="text-5xl sm:text-6xl font-extrabold leading-tight tracking-tight">
+              SDMPL Cricket <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-black to-gray-600">
+                Tournament 2025
+              </span>
             </h1>
-            <p className="text-xl sm:text-2xl text-gray-600 max-w-2xl mx-auto">
-              Join the ultimate cricket championship experience with top teams and premium facilities.
+
+            <p className="text-xl text-gray-700 font-bold tracking-wide max-w-2xl mx-auto leading-relaxed drop-shadow-sm">
+              Experience the thrill of competitive cricket. Register now and be part of the biggest sports event of the year!
             </p>
-          </div>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 text-gray-700 pt-4">
-            <div className="flex items-center gap-2">
-              <Calendar className="w-5 h-5 text-black" />
-              <span className="text-lg font-medium">Dec 12 - Dec 17, 2025</span>
+
+            {/* INFO BADGES */}
+            <div className="space-y-4 max-w-md mx-auto pt-4">
+
+              <div className="bg-white rounded-xl p-4 shadow-md border flex items-center justify-center gap-3">
+                <Calendar className="w-6 h-6 text-black" />
+                <div>
+                  <p className="font-semibold">Auction Date</p>
+                  <p className="text-sm text-gray-600">Nov 29, 2025</p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl p-4 shadow-md border flex items-center justify-center gap-3">
+                <Calendar className="w-6 h-6 text-black" />
+                <div>
+                  <p className="font-semibold">Tournament</p>
+                  <p className="text-sm text-gray-600">Dec 12 – Dec 17, 2025</p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl p-4 shadow-md border flex items-center justify-center gap-3">
+                <Trophy className="w-6 h-6 text-black" />
+                <p className="font-semibold">Rathnavarma Hegde Stadium, SDMCET Dharwad</p>
+              </div>
+
             </div>
-            <div className="hidden sm:block w-px h-6 bg-gray-300"></div>
-            <div className="flex items-center gap-2">
-              <Trophy className="w-5 h-5 text-black" />
-              <span className="text-lg font-medium">Rathnavarma Hegde Stadium, SDMCET Dharwad</span>
+
+            <Link href="/register">
+              <Button className="mt-5 bg-black hover:bg-gray-900 text-white text-lg px-10 py-7 font-semibold rounded-xl transition-all hover:shadow-2xl">
+                Register Now
+              </Button>
+            </Link>
+          </div>
+        </section>
+
+        {/* FEATURES */}
+        <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-14 border-t border-gray-300 pt-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <Card className="border shadow-md rounded-2xl hover:shadow-xl transition-all">
+              <CardHeader className="text-center">
+                <Zap className="w-10 h-10 text-black mb-3 mx-auto" />
+                <CardTitle className="text-xl font-bold">Entry Fee</CardTitle>
+              </CardHeader>
+              <CardContent className="text-center pb-6">
+                <p className="text-4xl font-extrabold text-black">₹120</p>
+                <p className="text-gray-600 mt-2">Per Team</p>
+              </CardContent>
+            </Card>
+
+            <Card className="border shadow-md rounded-2xl hover:shadow-xl transition-all">
+              <CardHeader className="text-center">
+                <Users className="w-10 h-10 text-black mb-3 mx-auto" />
+                <CardTitle className="text-xl font-bold">Our Sponsors</CardTitle>
+                <CardDescription>Supported by amazing partners</CardDescription>
+              </CardHeader>
+
+              <CardContent className="pb-6">
+                <div className="mx-auto text-left w-fit">
+                  <ul className="space-y-3 text-gray-800 font-medium">
+                    <li>Team Pratibimb</li>
+                    <li>Team Antaranga</li>
+                    <li>Team Astitva</li>
+                    <li>Team D’maniax</li>
+                    <li>Team Tashan</li>
+                    <li>Team Intensity</li>
+                  </ul>
+                </div>
+              </CardContent>
+            </Card>
+
+          </div>
+        </section>
+
+        {/* RULES */}
+        <section className="border-t border-gray-300 py-14">
+          <div className="max-w-5xl mx-auto px-4">
+            <h2 className="text-3xl font-bold mb-6 text-center">Tournament Rules</h2>
+
+            <div className="space-y-5 text-gray-700 text-lg max-w-3xl mx-auto">
+              {[
+                "Registration closes after 120 spots.",
+                "10 overs per side format.",
+                "Teams must arrive 30 minutes early.",
+                "Player photo upload is mandatory.",
+                "Referee decisions are final and binding.",
+                "Verification takes a few hours. Check status in the menu.",
+              ].map((rule, i) => (
+                <div key={i} className="flex items-start gap-3">
+                  <span className="font-bold mt-1">•</span>
+                  <span>{rule}</span>
+                </div>
+              ))}
             </div>
           </div>
+        </section>
 
-          <Link href="/register">
-            <Button
-              size="lg"
-              className="bg-black hover:bg-gray-900 text-white text-lg px-10 py-7 font-semibold rounded-lg transition-all hover:shadow-lg"
-            >
-              Register Now
-            </Button>
-          </Link>
-        </div>
-      </section>
-
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 border-t border-gray-200">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          <Card className="border border-gray-300 shadow-none hover:shadow-md transition-shadow">
-            <CardHeader>
-              <Zap className="w-8 h-8 text-black mb-2" />
-              <CardTitle>Entry Fee</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p className="text-3xl font-bold text-black">₹100</p>
-              <p className="text-gray-600 mt-2">Per Team Registration</p>
-            </CardContent>
-          </Card>
-        </div>
-      </section>
-
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 border-t border-gray-200">
-        <Card className="border border-gray-300 shadow-none">
-          <CardHeader>
-            <CardTitle className="text-3xl font-bold">Tournament Rules</CardTitle>
-            <CardDescription className="text-gray-600">Important guidelines for all participants</CardDescription>
-          </CardHeader>
-          <CardContent>
-            <ul className="space-y-4 text-gray-700">
-              <li className="flex items-start gap-3">
-                <span className="text-black font-bold mt-1">•</span>
-                <span>Registration will close once the 120 spots are filled.</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-black font-bold mt-1">•</span>
-                <span>All matches are limited overs format (10 overs per side)</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-black font-bold mt-1">•</span>
-                <span>Teams must arrive 30 minutes before their scheduled match</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-black font-bold mt-1">•</span>
-                <span>A photo upload is mandatory for all participants.</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-black font-bold mt-1">•</span>
-                <span>Decisions made by the referee are final and binding</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-black font-bold mt-1">•</span>
-                <span>Please note that verification usually takes a few hours. You can check your registration status by clicking on the "Check Status" option in the ☰ hamburger menu.</span>
-              </li>
-            </ul>
-          </CardContent>
-        </Card>
-      </section>
-
-      <Footer />
+        <Footer />
+      </div>
     </div>
   )
 }

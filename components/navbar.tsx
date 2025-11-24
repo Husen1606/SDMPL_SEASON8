@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { Menu, X } from "lucide-react"
 import { useState } from "react"
+import Image from "next/image";
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -12,10 +13,15 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
 
-          {/* Logo */}
           <Link href="/" className="flex items-center space-x-3 group">
-            <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform">
-              <span className="font-bold text-black text-lg">🏏</span>
+            <div className="w-10 h-10 rounded-lg overflow-hidden bg-white flex items-center justify-center group-hover:scale-110 transition-transform">
+              <Image
+                src="/logo.png"
+                alt="SDMPL Logo"
+                width={40}
+                height={40}
+                className="object-contain"
+              />
             </div>
             <div>
               <span className="text-lg font-bold text-white group-hover:text-gray-300 transition-colors">

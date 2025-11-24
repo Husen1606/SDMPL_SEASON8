@@ -21,7 +21,7 @@ import { toast } from "sonner";
 export default function RegisterPage() {
   const router = useRouter();
 
-  const AMOUNT = 100;
+  const AMOUNT = 120;
 
   const [upiList, setUpiList] = useState<string[]>([]);
   const [loadingSettings, setLoadingSettings] = useState(true);
@@ -180,9 +180,21 @@ export default function RegisterPage() {
   };
 
   const qrImages = [
-    "/SDMPL PayScan1.jpg",
-    "/SDMPL PayScan.jpg",
+    { upi: "sammedshiraguppi@axl", img: "/sammedshiraguppi@axl.jpg" },
+    { upi: "9980177959@ybl", img: "/9980177959@ybl.jpg" },
+    { upi: "9686108430@ybl", img: "/9686108430@ybl.jpg" }, // MUST ALWAYS BE SECOND
   ];
+
+  const specialUPI = "9686108430@ybl";
+
+  const matchedQR = qrImages.filter(qr => upiList.includes(qr.upi));
+
+  const reorderedQR = matchedQR.sort((a, b) => {
+    if (a.upi === specialUPI) return 1;   // push to preferred position
+    if (b.upi === specialUPI) return -1;
+    return 0;
+  });
+
 
   const handleSave = async () => {
     if (!validateForm()) return;
@@ -487,19 +499,19 @@ export default function RegisterPage() {
                 ) : (
                   <div className="space-y-4">
 
-                    {upiList.map((upi, index) => (
+                    {reorderedQR.map((item, index) => (
                       <div
                         key={index}
                         className="p-4 bg-white border rounded-lg space-y-3"
                       >
                         {/* UPI + Copy Button */}
                         <div className="flex items-center justify-between">
-                          <span className="font-medium">{upi}</span>
+                          <span className="font-medium">{item.upi}</span>
                           <button
                             type="button"
                             className="px-3 py-1 bg-black text-white text-sm rounded"
                             onClick={() => {
-                              navigator.clipboard.writeText(upi);
+                              navigator.clipboard.writeText(item.upi);
                               toast.success("UPI ID Copied!");
                             }}
                           >
@@ -507,17 +519,18 @@ export default function RegisterPage() {
                           </button>
                         </div>
 
-                        {/* QR CODE BOUND TO UPI */}
+                        {/* QR CODE based on matched and reordered image */}
                         <div className="flex flex-col items-center mt-2">
                           <p className="text-sm font-medium mb-1">Scan & Pay</p>
                           <img
-                            src={qrImages[index]}
-                            alt={`QR for ${upi}`}
+                            src={item.img}
+                            alt={`QR for ${item.upi}`}
                             className="w-48 h-48 border rounded-lg shadow object-cover"
                           />
                         </div>
                       </div>
                     ))}
+
 
                   </div>
                 )}

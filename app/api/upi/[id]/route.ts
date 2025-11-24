@@ -3,12 +3,12 @@ import { createClient } from "@/lib/supabase-server"
 
 export async function DELETE(
   req: Request,
-  { params }: { params: { id: string } }
+  { params }: { params: Promise<{ id: string }> }
 ) {
   try {
     const supabase = await createClient()
 
-    const { id } = params
+    const { id } = await params
 
     if (!id) {
       return NextResponse.json({ error: "ID missing" }, { status: 400 })
@@ -25,3 +25,4 @@ export async function DELETE(
     return NextResponse.json({ error: err.message }, { status: 500 })
   }
 }
+

@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import Image from "next/image";
 import { Mail, Phone, MapPin, Facebook, Twitter, Instagram, Github } from "lucide-react"
 
 export default function Footer() {
@@ -11,14 +12,21 @@ export default function Footer() {
           {/* Logo and Description */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-3 group">
-              <div className="w-12 h-12 bg-white rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform">
-                <span className="font-bold text-black text-xl">🏏</span>
+              <div className="w-12 h-12 rounded-lg overflow-hidden flex items-center justify-center group-hover:scale-110 transition-transform">
+                <Image
+                  src="/logo.png"
+                  alt="SDMPL Logo"
+                  width={48}
+                  height={48}
+                  className="object-contain"
+                />
               </div>
               <div>
                 <span className="text-xl font-bold text-white">SDMPL Season 8</span>
                 <span className="text-xs text-gray-400 block">Cricket Tournament</span>
               </div>
             </Link>
+
             <p className="text-gray-400 text-sm">
               Join the ultimate cricket championship experience with top teams and premium facilities.
             </p>
@@ -81,8 +89,8 @@ export default function Footer() {
               </li>
 
               {/* Location */}
-              <li className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-gray-400 mt-1 flex-shrink-0" />
+              <li className="flex items-center gap-3">
+                <MapPin className="w-4 h-4 text-gray-400 flex-shrink-0" />
                 <a
                   href="https://www.google.com/maps/place/Ratnavarma+Hegde+Stadium+SDMCET/"
                   className="text-gray-400 hover:text-white transition-colors text-sm leading-relaxed"
@@ -93,7 +101,6 @@ export default function Footer() {
 
             </ul>
           </div>
-
 
           {/* Social Media */}
           <div>
