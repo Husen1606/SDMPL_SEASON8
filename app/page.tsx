@@ -16,7 +16,7 @@ export default function HomePage() {
         backgroundSize: "contain",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",
-        backgroundAttachment: "fixed", // <-- keeps image fixed at center
+        backgroundAttachment: "fixed",
         backgroundColor: "#ffffff",
       }}
     >
@@ -26,7 +26,7 @@ export default function HomePage() {
         <Navbar />
 
         {/* HERO SECTION */}
-        <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16 text-center">
+        <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12 pb-16 text-center">
           <div className="space-y-6">
             <h1 className="text-5xl sm:text-6xl font-extrabold leading-tight tracking-tight">
               SDMPL Cricket <br />
@@ -85,7 +85,7 @@ export default function HomePage() {
               </CardHeader>
               <CardContent className="text-center pb-6">
                 <p className="text-4xl font-extrabold text-black">₹120</p>
-                <p className="text-gray-600 mt-2">Per Team</p>
+                <p className="text-gray-600 mt-2">Per Head</p>
               </CardContent>
             </Card>
 
