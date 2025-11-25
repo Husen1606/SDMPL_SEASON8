@@ -267,6 +267,7 @@ export default function RegisterPage() {
     "SDM Mavericks",
     "SKR",
     "SDM Panthers",
+    "SDM Hunterz"
   ];
   const batStyles = ["Right Handed", "Left Handed"];
   const bowlStyles = ["Right Arm", "Left Arm"];
