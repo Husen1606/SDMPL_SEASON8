@@ -87,11 +87,17 @@ export default function RegisterPage() {
 
     if (file.size > MAX_PHOTO_SIZE) {
       toast.error("Image must be less than 1.5 MB");
+      setSelectedFile(null);
+      setImagePreview(null);
+      e.target.value = "";  // CLEAR the input box
       return;
     }
 
     if (!file.type.startsWith("image/")) {
       toast.error("Invalid image file");
+      setSelectedFile(null);
+      setImagePreview(null);
+      e.target.value = "";  // CLEAR the input box
       return;
     }
 
@@ -101,6 +107,7 @@ export default function RegisterPage() {
     reader.onload = (event) => setImagePreview(event.target?.result as string);
     reader.readAsDataURL(file);
   };
+
 
   const handleSelectChange = (name: string, value: string) => {
     setFormData((prev) => ({ ...prev, [name]: value }));
@@ -112,8 +119,9 @@ export default function RegisterPage() {
     if (!/^[a-zA-Z\s]+$/.test(formData.name.trim())) return toast.error("Invalid name"), false;
 
     if (!formData.usn.trim()) return toast.error("Enter USN"), false;
-    if (!/^[0-9][A-Z]{2}[0-9]{2}[A-Z]{2}[0-9]{3}$/i.test(formData.usn.trim()))
+    if (!/^(?:[0-9][A-Z]{2}[0-9]{2}[A-Z]{2}[0-9]{3}|[0-9]{2}[A-Z]{2}[0-9]{4})$/.test(formData.usn.trim()))
       return toast.error("Invalid USN format"), false;
+
 
     if (!/^[6-9]\d{9}$/.test(formData.phone)) return toast.error("Invalid phone"), false;
 
@@ -578,21 +586,27 @@ export default function RegisterPage() {
 
                         if (file.size > 1.5 * 1024 * 1024) {
                           toast.error("Screenshot must be less than 1.5 MB");
+                          setPaymentScreenshot(null);
+                          setScreenshotPreview(null);
+                          e.target.value = "";  // clear file input
                           return;
                         }
 
                         if (!file.type.startsWith("image/")) {
                           toast.error("Invalid screenshot file");
+                          setPaymentScreenshot(null);
+                          setScreenshotPreview(null);
+                          e.target.value = "";  // clear file input
                           return;
                         }
 
                         setPaymentScreenshot(file);
 
                         const reader = new FileReader();
-                        reader.onload = (ev) =>
-                          setScreenshotPreview(ev.target?.result as string);
+                        reader.onload = (ev) => setScreenshotPreview(ev.target?.result as string);
                         reader.readAsDataURL(file);
                       }}
+
                     />
                     {screenshotPreview && (
                       <img
