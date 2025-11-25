@@ -1,40 +1,7 @@
-[00:00:05.001] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
-[00:00:05.731] Server  LOG      ✓ Ready in 4.1s
-[00:02:03.798] Server  LOG      ○ Compiling / ...
-[00:02:07.456] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:02:09.868] Browser WARN    Image with src "http://localhost:3000/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:02:09.981] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:02:09.981] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:02:09.981] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764055099111}
-[00:02:19.397] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764055108436}
-[00:03:30.243] Server  LOG      ✓ Compiled in 122ms
-[00:03:52.745] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:03:53.910] Browser WARN    Image with src "http://localhost:3000/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:03:53.910] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:03:53.911] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
-[00:03:53.911] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764055203030}
-[00:04:28.858] Server  LOG      ✓ Compiled in 104ms
-[00:08:48.667] Server  LOG      ✓ Compiled in 133ms
-[00:11:11.650] Server  LOG      ✓ Compiled in 135ms
-[00:11:12.134] Browser ERROR   ./app/register/page.tsx:611:43
-Parsing ecmascript source code failed
-  609 |
-  610 |
-> 611 |                       setPaymentScreenshot(file);
-      |                                           ^
-  612 |
-  613 |                     const reader = new FileReader();
-  614 |                         reader.onload = (ev) =>
-
-Expected '</', got '('
-
-Import traces:
-  Client Component Browser:
-    ./app/register/page.tsx [Client Component Browser]
-    ./app/register/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./app/register/page.tsx [Client Component SSR]
-    ./app/register/page.tsx [Server Component]
-[00:11:16.158] Server  LOG      ✓ Compiled in 118ms
-[00:11:27.843] Server  LOG      ✓ Compiled in 103ms
+[00:00:03.145] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:03.799] Server  LOG      ✓ Ready in 2.8s
+[00:00:08.947] Server  LOG      ○ Compiling / ...
+[00:00:13.290] Browser WARN    Image with src "http://localhost:3000/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:13.291] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:13.291] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:13.291] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764057236463}

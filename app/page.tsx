@@ -126,12 +126,20 @@ export default function HomePage() {
                 "Player photo upload is mandatory.",
                 "Referee decisions are final and binding.",
                 "Verification takes a few hours. Check status in the menu.",
-              ].map((rule, i) => (
-                <div key={i} className="flex items-start gap-3">
-                  <span className="font-bold mt-1">•</span>
-                  <span>{rule}</span>
-                </div>
-              ))}
+                "If any wrong or misleading information is found, the player will be disqualified and no amount will be refunded."
+              ].map((rule, i) => {
+                const isImportant =
+                  rule.includes("disqualified");
+
+                return (
+                  <div key={i} className="flex items-start gap-3">
+                    <span className="font-bold mt-1">•</span>
+                    <span className={isImportant ? "font-bold text-red-600" : ""}>
+                      {rule}
+                    </span>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </section>
