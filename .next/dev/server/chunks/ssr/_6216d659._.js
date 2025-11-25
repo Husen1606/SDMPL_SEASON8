@@ -139,7 +139,7 @@ function AdminDashboard() {
                 const { data: todayRegistrations, error: todayError } = await supabase.from("registrations").select("*").gte("created_at", today.toISOString());
                 if (todayError) throw todayError;
                 const totalRegistrations = allRegistrations?.length || 0;
-                const totalRevenue = (allRegistrations?.length || 0) * 100;
+                const totalRevenue = (allRegistrations?.length || 0) * 120;
                 const todayCount = todayRegistrations?.length || 0;
                 setStats({
                     totalRegistrations,
