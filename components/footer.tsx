@@ -128,6 +128,15 @@ export default function Footer() {
             <div className="flex flex-col sm:flex-row items-center gap-2 text-sm text-gray-400">
               <span>Developed by</span>
               <a
+                href="https://github.com/ANANTNAG01K"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-white transition-colors"
+              >
+                <Github className="w-4 h-4" />
+                <span className="font-medium">ANANTNAG01K</span>
+              </a>
+              <a
                 href="https://github.com/Husen1606"
                 target="_blank"
                 rel="noopener noreferrer"
